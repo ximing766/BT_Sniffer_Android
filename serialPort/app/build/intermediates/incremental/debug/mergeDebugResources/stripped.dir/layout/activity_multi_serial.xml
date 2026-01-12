@@ -37,11 +37,10 @@
 
                 <ImageView
                     android:id="@+id/icon_nav_monitor"
-                    android:layout_width="@dimen/nav_icon_size"
-                    android:layout_height="@dimen/nav_icon_size"
-                    android:contentDescription="串口监控"
-                    android:src="@android:drawable/ic_menu_view"
-                    android:tint="@color/selector_nav_icon" />
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/ic_menu_info_details"
+                    app:tint="@color/nav_text_normal" />
 
                 <TextView
                     android:id="@+id/tv_nav_monitor"
@@ -66,11 +65,10 @@
 
                 <ImageView
                     android:id="@+id/icon_nav_sniffer"
-                    android:layout_width="@dimen/nav_icon_size"
-                    android:layout_height="@dimen/nav_icon_size"
-                    android:contentDescription="Sniffer"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
                     android:src="@android:drawable/ic_menu_search"
-                    android:tint="@color/selector_nav_icon" />
+                    app:tint="@color/nav_text_normal" />
 
                 <TextView
                     android:id="@+id/tv_nav_sniffer"
@@ -95,17 +93,16 @@
 
                 <ImageView
                     android:id="@+id/icon_nav_setting"
-                    android:layout_width="@dimen/nav_icon_size"
-                    android:layout_height="@dimen/nav_icon_size"
-                    android:contentDescription="Setting"
-                    android:src="@android:drawable/ic_menu_manage"
-                    android:tint="@color/selector_nav_icon" />
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/ic_menu_preferences"
+                    app:tint="@color/nav_text_normal" />
 
                 <TextView
                     android:id="@+id/tv_nav_setting"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="设置"
+                    android:text="Setting"
                     android:textColor="@color/nav_text_normal"
                     android:textSize="@dimen/nav_text_size"
                     android:textStyle="bold" />
@@ -300,6 +297,7 @@
                                     android:layout_height="wrap_content"
                                     android:fontFamily="monospace"
                                     android:padding="12dp"
+                                    android:textColor="@color/black"
                                     android:textSize="30sp" />
                             </ScrollView>
 
@@ -436,6 +434,7 @@
                                     android:layout_height="wrap_content"
                                     android:fontFamily="monospace"
                                     android:padding="12dp"
+                                    android:textColor="@color/black"
                                     android:textSize="30sp" />
                             </ScrollView>
 

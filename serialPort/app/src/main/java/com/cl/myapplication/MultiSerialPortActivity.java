@@ -59,6 +59,14 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         
         initViews();
         initData();
+        
+        // MYTODO: JNI Test
+        int selfTestResult = RssiDirNative.getInstance().selfTest();
+        if (selfTestResult > 0) {
+            Toast.makeText(this, "JNI SelfTest Success: " + selfTestResult + " items", Toast.LENGTH_LONG).show();
+        } else {
+            Toast.makeText(this, "JNI SelfTest Failed: " + selfTestResult, Toast.LENGTH_LONG).show();
+        }
     }
     
     private void initViews() {
@@ -109,6 +117,8 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     private void updateSelected(ImageView imageView, boolean selected) {
         if (imageView == null) return;
         imageView.setSelected(selected);
+        int color = selected ? getResources().getColor(R.color.nav_text_selected) : getResources().getColor(R.color.nav_text_normal);
+        imageView.setColorFilter(color);
     }
     
     private void initData() {

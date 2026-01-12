@@ -1269,6 +1269,8 @@ int color background_floating_material_light 0x7f06001e
 int color background_material_dark 0x7f06001f
 int color background_material_light 0x7f060020
 int color bg_app 0x7f060021
+int color bg_surface 0x7f060302
+int color bg_surface_alt 0x7f060303
 int color black 0x7f060022
 int color bright_foreground_disabled_material_dark 0x7f060023
 int color bright_foreground_disabled_material_light 0x7f060024
@@ -1992,6 +1994,7 @@ int color secondary_text_default_material_light 0x7f0602f1
 int color secondary_text_disabled_material_dark 0x7f0602f2
 int color secondary_text_disabled_material_light 0x7f0602f3
 int color selector_log_text 0x7f0602f4
+int color selector_nav_icon 0x7f060304
 int color selector_spinner_text 0x7f0602f5
 int color switch_thumb_disabled_material_dark 0x7f0602f6
 int color switch_thumb_disabled_material_light 0x7f0602f7
@@ -2001,6 +2004,8 @@ int color switch_thumb_normal_material_dark 0x7f0602fa
 int color switch_thumb_normal_material_light 0x7f0602fb
 int color teal_200 0x7f0602fc
 int color teal_700 0x7f0602fd
+int color text_primary 0x7f060305
+int color text_secondary 0x7f060306
 int color tooltip_background_dark 0x7f0602fe
 int color tooltip_background_light 0x7f0602ff
 int color transparent 0x7f060300
@@ -2087,6 +2092,7 @@ int dimen abc_text_size_subtitle_material_toolbar 0x7f07004e
 int dimen abc_text_size_title_material 0x7f07004f
 int dimen abc_text_size_title_material_toolbar 0x7f070050
 int dimen appcompat_dialog_background_inset 0x7f070051
+int dimen button_min_width 0x7f07031b
 int dimen cardview_compat_inset_shadow 0x7f070052
 int dimen cardview_default_elevation 0x7f070053
 int dimen cardview_default_radius 0x7f070054
@@ -2098,6 +2104,7 @@ int dimen compat_button_padding_vertical_material 0x7f070059
 int dimen compat_control_corner_material 0x7f07005a
 int dimen compat_notification_large_icon_max_height 0x7f07005b
 int dimen compat_notification_large_icon_max_width 0x7f07005c
+int dimen control_height 0x7f07031c
 int dimen def_drawer_elevation 0x7f07005d
 int dimen design_appbar_elevation 0x7f07005e
 int dimen design_bottom_navigation_active_item_max_width 0x7f07005f
@@ -2152,6 +2159,7 @@ int dimen disabled_alpha_material_light 0x7f07008f
 int dimen fastscroll_default_thickness 0x7f070090
 int dimen fastscroll_margin 0x7f070091
 int dimen fastscroll_minimum_range 0x7f070092
+int dimen header_text_size 0x7f07031d
 int dimen highlight_alpha_material_colored 0x7f070093
 int dimen highlight_alpha_material_dark 0x7f070094
 int dimen highlight_alpha_material_light 0x7f070095
@@ -2159,6 +2167,7 @@ int dimen hint_alpha_material_dark 0x7f070096
 int dimen hint_alpha_material_light 0x7f070097
 int dimen hint_pressed_alpha_material_dark 0x7f070098
 int dimen hint_pressed_alpha_material_light 0x7f070099
+int dimen input_min_height 0x7f07031e
 int dimen item_touch_helper_max_drag_scroll_per_frame 0x7f07009a
 int dimen item_touch_helper_swipe_escape_max_velocity 0x7f07009b
 int dimen item_touch_helper_swipe_escape_velocity 0x7f07009c
@@ -2777,6 +2786,9 @@ int dimen mtrl_tooltip_minHeight 0x7f070300
 int dimen mtrl_tooltip_minWidth 0x7f070301
 int dimen mtrl_tooltip_padding 0x7f070302
 int dimen mtrl_transition_shared_axis_slide_distance 0x7f070303
+int dimen nav_height 0x7f07031f
+int dimen nav_icon_size 0x7f070320
+int dimen nav_text_size 0x7f070321
 int dimen notification_action_icon_size 0x7f070304
 int dimen notification_action_text_size 0x7f070305
 int dimen notification_big_circle_margin 0x7f070306
@@ -2792,6 +2804,9 @@ int dimen notification_small_icon_size_as_large 0x7f07030f
 int dimen notification_subtext_size 0x7f070310
 int dimen notification_top_pad 0x7f070311
 int dimen notification_top_pad_large_text 0x7f070312
+int dimen spacing_l 0x7f070322
+int dimen spacing_m 0x7f070323
+int dimen spacing_s 0x7f070324
 int dimen tooltip_corner_radius 0x7f070313
 int dimen tooltip_horizontal_padding 0x7f070314
 int dimen tooltip_margin 0x7f070315
@@ -3192,6 +3207,9 @@ int id homeAsUp 0x7f0900c6
 int id honorRequest 0x7f0900c7
 int id icon 0x7f0900c8
 int id icon_group 0x7f0900c9
+int id icon_nav_monitor 0x7f0901de
+int id icon_nav_setting 0x7f0901df
+int id icon_nav_sniffer 0x7f0901e0
 int id ifRoom 0x7f0900ca
 int id ignore 0x7f0900cb
 int id ignoreRequest 0x7f0900cc

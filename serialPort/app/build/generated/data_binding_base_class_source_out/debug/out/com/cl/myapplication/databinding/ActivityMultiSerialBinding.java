@@ -7,6 +7,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.RelativeLayout;
 import android.widget.Spinner;
@@ -60,6 +61,15 @@ public abstract class ActivityMultiSerialBinding extends ViewDataBinding {
   public final EditText etSend2;
 
   @NonNull
+  public final ImageView iconNavMonitor;
+
+  @NonNull
+  public final ImageView iconNavSetting;
+
+  @NonNull
+  public final ImageView iconNavSniffer;
+
+  @NonNull
   public final LinearLayout layoutBottomNav;
 
   @NonNull
@@ -105,6 +115,7 @@ public abstract class ActivityMultiSerialBinding extends ViewDataBinding {
       Button btnClear1, Button btnClear2, Button btnOpen1, Button btnOpen2, Button btnRefreshPorts,
       Button btnSend1, Button btnSend2, CheckBox cbHexRecv1, CheckBox cbHexRecv2,
       CheckBox cbHexSend1, CheckBox cbHexSend2, EditText etSend1, EditText etSend2,
+      ImageView iconNavMonitor, ImageView iconNavSetting, ImageView iconNavSniffer,
       LinearLayout layoutBottomNav, LinearLayout navMonitor, LinearLayout navSetting,
       LinearLayout navSniffer, LinearLayout pageMonitor, RelativeLayout pageSetting,
       RelativeLayout pageSniffer, Spinner spinnerDevice1, Spinner spinnerDevice2, TextView tvData1,
@@ -123,6 +134,9 @@ public abstract class ActivityMultiSerialBinding extends ViewDataBinding {
     this.cbHexSend2 = cbHexSend2;
     this.etSend1 = etSend1;
     this.etSend2 = etSend2;
+    this.iconNavMonitor = iconNavMonitor;
+    this.iconNavSetting = iconNavSetting;
+    this.iconNavSniffer = iconNavSniffer;
     this.layoutBottomNav = layoutBottomNav;
     this.navMonitor = navMonitor;
     this.navSetting = navSetting;

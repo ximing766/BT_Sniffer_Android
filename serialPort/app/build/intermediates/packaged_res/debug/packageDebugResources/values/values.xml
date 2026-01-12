@@ -35,31 +35,45 @@
         <item>2：中 40ms</item>
         <item>3：慢 60ms</item>
     </string-array>
-    <color name="bg_app">#F2F5F9</color>
+    <color name="bg_app">#E9EEF5</color>
+    <color name="bg_surface">#F5F7FC</color>
+    <color name="bg_surface_alt">#FDFBFF</color>
     <color name="black">#FF000000</color>
-    <color name="colorAccent">#FF4081</color>
+    <color name="colorAccent">#E84393</color>
     <color name="colorItemGrey">#e4e4e4</color>
     <color name="colorLightBlue">#ffa0a7cc</color>
-    <color name="colorPrimary">#3F51B5</color>
-    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorPrimary">#4B6EDC</color>
+    <color name="colorPrimaryDark">#3E5BC2</color>
     <color name="colorVeryLightBlue">#55a0a7cc</color>
     <color name="color_20ffffff">#20ffffff</color>
     <color name="color_888888">#888888</color>
-    <color name="divider">#B6B6B6</color>
+    <color name="divider">#D6DEE9</color>
     <color name="log_bg">#e5e5e5</color>
-    <color name="nav_bg">#FFFFFF</color>
-    <color name="nav_divider">#E0E0E0</color>
-    <color name="nav_text_normal">#9E9E9E</color>
-    <color name="nav_text_selected">#3F51B5</color>
-    <color name="on_pressed">#30bfbfbf</color>
+    <color name="nav_bg">@color/bg_surface</color>
+    <color name="nav_divider">#D6DEE9</color>
+    <color name="nav_text_normal">#667085</color>
+    <color name="nav_text_selected">@color/colorPrimary</color>
+    <color name="on_pressed">#1F4B6EDC</color>
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
     <color name="purple_700">#FF3700B3</color>
-    <color name="secondary_text">#727272</color>
+    <color name="secondary_text">#4B5563</color>
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_700">#FF018786</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#4B5563</color>
     <color name="transparent">#00000000</color>
     <color name="white">#FFFFFFFF</color>
+    <dimen name="button_min_width">96dp</dimen>
+    <dimen name="control_height">96dp</dimen>
+    <dimen name="header_text_size">36sp</dimen>
+    <dimen name="input_min_height">84dp</dimen>
+    <dimen name="nav_height">106dp</dimen>
+    <dimen name="nav_icon_size">32dp</dimen>
+    <dimen name="nav_text_size">30sp</dimen>
+    <dimen name="spacing_l">16dp</dimen>
+    <dimen name="spacing_m">12dp</dimen>
+    <dimen name="spacing_s">8dp</dimen>
     <string name="app_name">串口调试助手</string>
     <string name="close_serial_port">关闭串口</string>
     <string name="input_data">输入命令</string>
@@ -74,20 +88,25 @@
     <string name="title_stop_bits">停止位:</string>
     <style name="ButtonStyle">
         <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">50dp</item>
-        <item name="android:textSize">17dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:textSize">18sp</item>
     </style>
     <style name="Theme.MyApplication" parent="Theme.AppCompat.Light.NoActionBar">
         
-        <item name="colorPrimary">@color/purple_500</item>
-        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
         <item name="colorOnPrimary">@color/white</item>
         
-        <item name="colorSecondary">@color/teal_200</item>
-        <item name="colorSecondaryVariant">@color/teal_700</item>
-        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/white</item>
         
         <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
         
+        <item name="android:windowBackground">@color/bg_app</item>
+        <item name="android:colorBackground">@color/bg_app</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="colorControlHighlight">@color/on_pressed</item>
     </style>
 </resources>

@@ -1,4 +1,4 @@
-#Mon Jan 12 14:55:34 CST 2026
+#Mon Jan 12 16:58:56 CST 2026
 base.0=E\:\\Work\\Android\\serialPort\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=E\:\\Work\\Android\\serialPort\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
 base.2=E\:\\Work\\Android\\serialPort\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\11\\classes.dex

@@ -1,5 +1,9 @@
 [
     {
+        "merged": "C:\\Users\\16379\\.gradle\\daemon\\8.7\\com.cl.myapplication.app-debug-37:\\color_selector_nav_icon.xml.flat",
+        "source": "C:\\Users\\16379\\.gradle\\daemon\\8.7\\com.cl.myapplication.app-main-39:\\color\\selector_nav_icon.xml"
+    },
+    {
         "merged": "C:\\Users\\16379\\.gradle\\daemon\\8.7\\com.cl.myapplication.app-debug-37:\\mipmap-xhdpi_ic_launcher.png.flat",
         "source": "C:\\Users\\16379\\.gradle\\daemon\\8.7\\com.cl.myapplication.app-main-39:\\mipmap-xhdpi\\ic_launcher.png"
     },

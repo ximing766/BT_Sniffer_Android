@@ -5,6 +5,7 @@ import android.text.TextUtils;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
+import android.widget.ImageView;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -99,6 +100,15 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         binding.tvNavMonitor.setTextColor(index == 0 ? colorSelected : colorNormal);
         binding.tvNavSniffer.setTextColor(index == 1 ? colorSelected : colorNormal);
         binding.tvNavSetting.setTextColor(index == 2 ? colorSelected : colorNormal);
+
+        updateSelected(binding.iconNavMonitor, index == 0);
+        updateSelected(binding.iconNavSniffer, index == 1);
+        updateSelected(binding.iconNavSetting, index == 2);
+    }
+
+    private void updateSelected(ImageView imageView, boolean selected) {
+        if (imageView == null) return;
+        imageView.setSelected(selected);
     }
     
     private void initData() {

@@ -6,366 +6,450 @@
     <data>
     </data>
 
-    <LinearLayout
+    <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="@color/colorLightBlue"
-        android:orientation="vertical">
+        android:background="@color/bg_app"
+        android:fitsSystemWindows="true">
 
-        <!-- Header -->
+        <!-- Bottom Navigation Bar -->
         <LinearLayout
+            android:id="@+id/layout_bottom_nav"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:background="@color/colorPrimary"
-            android:gravity="center_vertical"
-            android:minHeight="70dp"
+            android:layout_height="80dp"
+            android:layout_alignParentBottom="true"
+            android:background="@color/nav_bg"
+            android:elevation="8dp"
             android:orientation="horizontal"
-            android:paddingLeft="16dp"
-            android:paddingRight="16dp">
+            android:weightSum="3">
 
-            <TextView
+            <!-- Tab 1: Monitor -->
+            <LinearLayout
+                android:id="@+id/nav_monitor"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:text="双串口调试 (115200)"
-                android:textColor="@color/white"
-                android:textSize="26sp"
-                android:textStyle="bold" />
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center"
+                android:orientation="vertical">
 
-            <Button
-                android:id="@+id/btn_refresh_ports"
-                android:layout_width="wrap_content"
-                android:layout_height="50dp"
-                android:background="@color/colorAccent"
-                android:text="刷新"
-                android:textColor="@color/white"
-                android:textSize="20sp" />
+                <TextView
+                    android:id="@+id/tv_nav_monitor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="串口监控"
+                    android:textColor="@color/nav_text_selected"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
 
+            <!-- Tab 2: Sniffer -->
+            <LinearLayout
+                android:id="@+id/nav_sniffer"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_nav_sniffer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sniffer"
+                    android:textColor="@color/nav_text_normal"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Tab 3: Setting -->
+            <LinearLayout
+                android:id="@+id/nav_setting"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_nav_setting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="设置"
+                    android:textColor="@color/nav_text_normal"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
         </LinearLayout>
 
-        <!-- Main Content Area -->
-        <LinearLayout
+        <!-- Divider Line above Nav -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_above="@id/layout_bottom_nav"
+            android:background="@color/nav_divider" />
+
+        <!-- Content Area -->
+        <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:orientation="vertical"
-            android:padding="8dp">
+            android:layout_above="@id/layout_bottom_nav">
 
-            <!-- 串口 1 -->
-            <androidx.cardview.widget.CardView
+            <!-- Page 1: Serial Monitor (Existing Logic) -->
+            <LinearLayout
+                android:id="@+id/page_monitor"
                 android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_marginBottom="8dp"
-                android:layout_weight="1"
-                app:cardCornerRadius="8dp"
-                app:cardElevation="4dp">
+                android:layout_height="match_parent"
+                android:orientation="vertical">
 
+                <!-- Header -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/colorPrimary"
+                    android:gravity="center_vertical"
+                    android:minHeight="90dp"
+                    android:orientation="horizontal"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="双串口调试 (115200)"
+                        android:textColor="@color/white"
+                        android:textSize="32sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btn_refresh_ports"
+                        android:layout_width="wrap_content"
+                        android:layout_height="70dp"
+                        android:background="@color/colorAccent"
+                        android:text="刷新"
+                        android:textColor="@color/white"
+                        android:textSize="28sp" />
+
+                </LinearLayout>
+
+                <!-- Main Content Area -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:orientation="vertical"
-                    android:padding="12dp">
+                    android:padding="8dp">
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="串口 1"
-                        android:textColor="@color/colorPrimary"
-                        android:textSize="24sp"
-                        android:textStyle="bold" />
-
-                    <!-- Device Selection & Open -->
-                    <LinearLayout
+                    <!-- 串口 1 -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal">
+                        android:layout_height="0dp"
+                        android:layout_marginBottom="8dp"
+                        android:layout_weight="1"
+                        app:cardBackgroundColor="@color/white"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="2dp">
 
-                        <Spinner
-                            android:id="@+id/spinner_device_1"
-                            android:layout_width="0dp"
-                            android:layout_height="60dp"
-                            android:layout_weight="1"
-                            android:background="@color/colorLightBlue" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:padding="12dp">
 
-                        <Button
-                            android:id="@+id/btn_open_1"
-                            android:layout_width="100dp"
-                            android:layout_height="60dp"
-                            android:layout_marginLeft="12dp"
-                            android:background="@color/colorAccent"
-                            android:text="打开"
-                            android:textColor="@color/white"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
-                    </LinearLayout>
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="串口 1"
+                                android:textColor="@color/colorPrimary"
+                                android:textSize="30sp"
+                                android:textStyle="bold" />
 
-                    <!-- Send Area -->
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="12dp"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal">
+                            <!-- Row 1: Config & Receive Control -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="发送:"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
+                                <Spinner
+                                    android:id="@+id/spinner_device_1"
+                                    android:layout_width="0dp"
+                                    android:layout_height="70dp"
+                                    android:layout_weight="1"
+                                    android:background="@drawable/bg_border_input" />
 
-                        <CheckBox
-                            android:id="@+id/cb_hex_send_1"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginLeft="12dp"
-                            android:text="HEX"
-                            android:textSize="22sp" />
+                                <Button
+                                    android:id="@+id/btn_open_1"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="70dp"
+                                    android:layout_marginLeft="8dp"
+                                    android:background="@color/colorAccent"
+                                    android:paddingLeft="20dp"
+                                    android:paddingRight="20dp"
+                                    android:text="打开"
+                                    android:textColor="@color/white"
+                                    android:textSize="28sp"
+                                    android:textStyle="bold" />
 
-                        <View
-                            android:layout_width="0dp"
-                            android:layout_height="1dp"
-                            android:layout_weight="1" />
+                                <CheckBox
+                                    android:id="@+id/cb_hex_recv_1"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="8dp"
+                                    android:text="HEX"
+                                    android:textSize="28sp" />
 
-                        <Button
-                            android:id="@+id/btn_send_1"
-                            android:layout_width="100dp"
-                            android:layout_height="50dp"
-                            android:background="@color/colorPrimary"
-                            android:text="发送"
-                            android:textColor="@color/white"
-                            android:textSize="20sp" />
-                    </LinearLayout>
+                                <Button
+                                    android:id="@+id/btn_clear_1"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="70dp"
+                                    android:layout_marginLeft="8dp"
+                                    android:background="@color/secondary_text"
+                                    android:paddingLeft="20dp"
+                                    android:paddingRight="20dp"
+                                    android:text="清空"
+                                    android:textColor="@color/white"
+                                    android:textSize="28sp" />
+                            </LinearLayout>
 
-                    <EditText
-                        android:id="@+id/et_send_1"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
-                        android:background="@color/log_bg"
-                        android:hint="输入发送内容..."
-                        android:minHeight="60dp"
-                        android:padding="12dp"
-                        android:textSize="20sp" />
+                            <!-- Row 2: Send Control -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
 
-                    <!-- Receive Area -->
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="12dp"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal">
+                                <CheckBox
+                                    android:id="@+id/cb_hex_send_1"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="HEX"
+                                    android:textSize="28sp" />
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="接收:"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
+                                <EditText
+                                    android:id="@+id/et_send_1"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="8dp"
+                                    android:layout_weight="1"
+                                    android:background="@drawable/bg_border_input"
+                                    android:hint="输入发送内容..."
+                                    android:minHeight="70dp"
+                                    android:padding="12dp"
+                                    android:textSize="28sp" />
 
-                        <CheckBox
-                            android:id="@+id/cb_hex_recv_1"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginLeft="12dp"
-                            android:text="HEX"
-                            android:textSize="22sp" />
+                                <Button
+                                    android:id="@+id/btn_send_1"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="70dp"
+                                    android:layout_marginLeft="8dp"
+                                    android:background="@color/colorPrimary"
+                                    android:paddingLeft="20dp"
+                                    android:paddingRight="20dp"
+                                    android:text="发送"
+                                    android:textColor="@color/white"
+                                    android:textSize="28sp" />
+                            </LinearLayout>
 
-                        <View
-                            android:layout_width="0dp"
-                            android:layout_height="1dp"
-                            android:layout_weight="1" />
+                            <!-- Row 3: Log -->
+                            <ScrollView
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/bg_border_input"
+                                android:fillViewport="true">
 
-                        <Button
-                            android:id="@+id/btn_clear_1"
-                            android:layout_width="100dp"
-                            android:layout_height="50dp"
-                            android:background="@color/secondary_text"
-                            android:text="清空"
-                            android:textColor="@color/white"
-                            android:textSize="20sp" />
-                    </LinearLayout>
+                                <TextView
+                                    android:id="@+id/tv_data_1"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="monospace"
+                                    android:padding="12dp"
+                                    android:textSize="28sp" />
+                            </ScrollView>
 
-                    <ScrollView
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- 串口 2 -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="0dp"
                         android:layout_marginTop="8dp"
                         android:layout_weight="1"
-                        android:background="@color/log_bg"
-                        android:fillViewport="true">
+                        app:cardBackgroundColor="@color/white"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="2dp">
 
-                        <TextView
-                            android:id="@+id/tv_data_1"
+                        <LinearLayout
                             android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="monospace"
-                            android:padding="12dp"
-                            android:textSize="18sp" />
-                    </ScrollView>
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:padding="12dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="串口 2"
+                                android:textColor="@color/colorPrimary"
+                                android:textSize="30sp"
+                                android:textStyle="bold" />
+
+                            <!-- Row 1: Config & Receive Control -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <Spinner
+                                    android:id="@+id/spinner_device_2"
+                                    android:layout_width="0dp"
+                                    android:layout_height="70dp"
+                                    android:layout_weight="1"
+                                    android:background="@drawable/bg_border_input" />
+
+                                <Button
+                                    android:id="@+id/btn_open_2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="70dp"
+                                    android:layout_marginLeft="8dp"
+                                    android:background="@color/colorAccent"
+                                    android:paddingLeft="20dp"
+                                    android:paddingRight="20dp"
+                                    android:text="打开"
+                                    android:textColor="@color/white"
+                                    android:textSize="28sp"
+                                    android:textStyle="bold" />
+
+                                <CheckBox
+                                    android:id="@+id/cb_hex_recv_2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="8dp"
+                                    android:text="HEX"
+                                    android:textSize="28sp" />
+
+                                <Button
+                                    android:id="@+id/btn_clear_2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="70dp"
+                                    android:layout_marginLeft="8dp"
+                                    android:background="@color/secondary_text"
+                                    android:paddingLeft="20dp"
+                                    android:paddingRight="20dp"
+                                    android:text="清空"
+                                    android:textColor="@color/white"
+                                    android:textSize="28sp" />
+                            </LinearLayout>
+
+                            <!-- Row 2: Send Control -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <CheckBox
+                                    android:id="@+id/cb_hex_send_2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="HEX"
+                                    android:textSize="28sp" />
+
+                                <EditText
+                                    android:id="@+id/et_send_2"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="8dp"
+                                    android:layout_weight="1"
+                                    android:background="@drawable/bg_border_input"
+                                    android:hint="输入发送内容..."
+                                    android:minHeight="70dp"
+                                    android:padding="12dp"
+                                    android:textSize="28sp" />
+
+                                <Button
+                                    android:id="@+id/btn_send_2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="70dp"
+                                    android:layout_marginLeft="8dp"
+                                    android:background="@color/colorPrimary"
+                                    android:paddingLeft="20dp"
+                                    android:paddingRight="20dp"
+                                    android:text="发送"
+                                    android:textColor="@color/white"
+                                    android:textSize="28sp" />
+                            </LinearLayout>
+
+                            <!-- Row 3: Log -->
+                            <ScrollView
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/bg_border_input"
+                                android:fillViewport="true">
+
+                                <TextView
+                                    android:id="@+id/tv_data_2"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="monospace"
+                                    android:padding="12dp"
+                                    android:textSize="28sp" />
+                            </ScrollView>
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
                 </LinearLayout>
-            </androidx.cardview.widget.CardView>
 
-            <!-- 串口 2 -->
-            <androidx.cardview.widget.CardView
+            </LinearLayout>
+
+            <!-- Page 2: Sniffer (Placeholder) -->
+            <RelativeLayout
+                android:id="@+id/page_sniffer"
                 android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_marginTop="8dp"
-                android:layout_weight="1"
-                app:cardCornerRadius="8dp"
-                app:cardElevation="4dp">
+                android:layout_height="match_parent"
+                android:background="@color/bg_app"
+                android:visibility="gone">
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="Sniffer 功能开发中..."
+                    android:textColor="@color/secondary_text"
+                    android:textSize="32sp" />
+            </RelativeLayout>
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="串口 2"
-                        android:textColor="@color/colorPrimary"
-                        android:textSize="24sp"
-                        android:textStyle="bold" />
+            <!-- Page 3: Setting (Placeholder) -->
+            <RelativeLayout
+                android:id="@+id/page_setting"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/bg_app"
+                android:visibility="gone">
 
-                    <!-- Device Selection & Open -->
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="设置页面"
+                    android:textColor="@color/secondary_text"
+                    android:textSize="32sp" />
+            </RelativeLayout>
 
-                        <Spinner
-                            android:id="@+id/spinner_device_2"
-                            android:layout_width="0dp"
-                            android:layout_height="60dp"
-                            android:layout_weight="1"
-                            android:background="@color/colorLightBlue" />
+        </FrameLayout>
 
-                        <Button
-                            android:id="@+id/btn_open_2"
-                            android:layout_width="100dp"
-                            android:layout_height="60dp"
-                            android:layout_marginLeft="12dp"
-                            android:background="@color/colorAccent"
-                            android:text="打开"
-                            android:textColor="@color/white"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
-                    </LinearLayout>
-
-                    <!-- Send Area -->
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="12dp"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="发送:"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
-
-                        <CheckBox
-                            android:id="@+id/cb_hex_send_2"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginLeft="12dp"
-                            android:text="HEX"
-                            android:textSize="22sp" />
-
-                        <View
-                            android:layout_width="0dp"
-                            android:layout_height="1dp"
-                            android:layout_weight="1" />
-
-                        <Button
-                            android:id="@+id/btn_send_2"
-                            android:layout_width="100dp"
-                            android:layout_height="50dp"
-                            android:background="@color/colorPrimary"
-                            android:text="发送"
-                            android:textColor="@color/white"
-                            android:textSize="20sp" />
-                    </LinearLayout>
-
-                    <EditText
-                        android:id="@+id/et_send_2"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
-                        android:background="@color/log_bg"
-                        android:hint="输入发送内容..."
-                        android:minHeight="60dp"
-                        android:padding="12dp"
-                        android:textSize="20sp" />
-
-                    <!-- Receive Area -->
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="12dp"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="接收:"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
-
-                        <CheckBox
-                            android:id="@+id/cb_hex_recv_2"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginLeft="12dp"
-                            android:text="HEX"
-                            android:textSize="22sp" />
-
-                        <View
-                            android:layout_width="0dp"
-                            android:layout_height="1dp"
-                            android:layout_weight="1" />
-
-                        <Button
-                            android:id="@+id/btn_clear_2"
-                            android:layout_width="100dp"
-                            android:layout_height="50dp"
-                            android:background="@color/secondary_text"
-                            android:text="清空"
-                            android:textColor="@color/white"
-                            android:textSize="20sp" />
-                    </LinearLayout>
-
-                    <ScrollView
-                        android:layout_width="match_parent"
-                        android:layout_height="0dp"
-                        android:layout_marginTop="8dp"
-                        android:layout_weight="1"
-                        android:background="@color/log_bg"
-                        android:fillViewport="true">
-
-                        <TextView
-                            android:id="@+id/tv_data_2"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="monospace"
-                            android:padding="12dp"
-                            android:textSize="18sp" />
-                    </ScrollView>
-
-                </LinearLayout>
-            </androidx.cardview.widget.CardView>
-
-        </LinearLayout>
-
-    </LinearLayout>
+    </RelativeLayout>
 
 </layout>

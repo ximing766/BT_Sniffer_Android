@@ -25,4 +25,11 @@
 
     <color name="color_888888">#888888</color>
     <color name="color_20ffffff">#20ffffff</color>
+
+    <!-- New Colors -->
+    <color name="bg_app">#F2F5F9</color>
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="nav_text_selected">#3F51B5</color>
+    <color name="nav_text_normal">#9E9E9E</color>
+    <color name="nav_divider">#E0E0E0</color>
 </resources>

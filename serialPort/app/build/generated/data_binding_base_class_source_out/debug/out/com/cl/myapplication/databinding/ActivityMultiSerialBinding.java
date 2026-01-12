@@ -7,6 +7,8 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
+import android.widget.LinearLayout;
+import android.widget.RelativeLayout;
 import android.widget.Spinner;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -58,6 +60,27 @@ public abstract class ActivityMultiSerialBinding extends ViewDataBinding {
   public final EditText etSend2;
 
   @NonNull
+  public final LinearLayout layoutBottomNav;
+
+  @NonNull
+  public final LinearLayout navMonitor;
+
+  @NonNull
+  public final LinearLayout navSetting;
+
+  @NonNull
+  public final LinearLayout navSniffer;
+
+  @NonNull
+  public final LinearLayout pageMonitor;
+
+  @NonNull
+  public final RelativeLayout pageSetting;
+
+  @NonNull
+  public final RelativeLayout pageSniffer;
+
+  @NonNull
   public final Spinner spinnerDevice1;
 
   @NonNull
@@ -69,11 +92,23 @@ public abstract class ActivityMultiSerialBinding extends ViewDataBinding {
   @NonNull
   public final TextView tvData2;
 
+  @NonNull
+  public final TextView tvNavMonitor;
+
+  @NonNull
+  public final TextView tvNavSetting;
+
+  @NonNull
+  public final TextView tvNavSniffer;
+
   protected ActivityMultiSerialBinding(Object _bindingComponent, View _root, int _localFieldCount,
       Button btnClear1, Button btnClear2, Button btnOpen1, Button btnOpen2, Button btnRefreshPorts,
       Button btnSend1, Button btnSend2, CheckBox cbHexRecv1, CheckBox cbHexRecv2,
       CheckBox cbHexSend1, CheckBox cbHexSend2, EditText etSend1, EditText etSend2,
-      Spinner spinnerDevice1, Spinner spinnerDevice2, TextView tvData1, TextView tvData2) {
+      LinearLayout layoutBottomNav, LinearLayout navMonitor, LinearLayout navSetting,
+      LinearLayout navSniffer, LinearLayout pageMonitor, RelativeLayout pageSetting,
+      RelativeLayout pageSniffer, Spinner spinnerDevice1, Spinner spinnerDevice2, TextView tvData1,
+      TextView tvData2, TextView tvNavMonitor, TextView tvNavSetting, TextView tvNavSniffer) {
     super(_bindingComponent, _root, _localFieldCount);
     this.btnClear1 = btnClear1;
     this.btnClear2 = btnClear2;
@@ -88,10 +123,20 @@ public abstract class ActivityMultiSerialBinding extends ViewDataBinding {
     this.cbHexSend2 = cbHexSend2;
     this.etSend1 = etSend1;
     this.etSend2 = etSend2;
+    this.layoutBottomNav = layoutBottomNav;
+    this.navMonitor = navMonitor;
+    this.navSetting = navSetting;
+    this.navSniffer = navSniffer;
+    this.pageMonitor = pageMonitor;
+    this.pageSetting = pageSetting;
+    this.pageSniffer = pageSniffer;
     this.spinnerDevice1 = spinnerDevice1;
     this.spinnerDevice2 = spinnerDevice2;
     this.tvData1 = tvData1;
     this.tvData2 = tvData2;
+    this.tvNavMonitor = tvNavMonitor;
+    this.tvNavSetting = tvNavSetting;
+    this.tvNavSniffer = tvNavSniffer;
   }
 
   @NonNull

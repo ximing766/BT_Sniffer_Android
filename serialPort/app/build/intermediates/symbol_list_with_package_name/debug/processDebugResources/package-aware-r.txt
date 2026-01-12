@@ -1269,6 +1269,7 @@ color background_floating_material_dark
 color background_floating_material_light
 color background_material_dark
 color background_material_light
+color bg_app
 color black
 color bright_foreground_disabled_material_dark
 color bright_foreground_disabled_material_light
@@ -1966,6 +1967,10 @@ color mtrl_textinput_disabled_color
 color mtrl_textinput_filled_box_default_background_color
 color mtrl_textinput_focused_box_stroke_color
 color mtrl_textinput_hovered_box_stroke_color
+color nav_bg
+color nav_divider
+color nav_text_normal
+color nav_text_selected
 color notification_action_color_filter
 color notification_icon_bg_color
 color on_pressed
@@ -2877,6 +2882,7 @@ drawable abc_textfield_search_material
 drawable abc_vector_test
 drawable avd_hide_password
 drawable avd_show_password
+drawable bg_border_input
 drawable btn_checkbox_checked_mtrl
 drawable btn_checkbox_checked_to_unchecked_mtrl_animation
 drawable btn_checkbox_unchecked_mtrl
@@ -3201,6 +3207,7 @@ id jumpToEnd
 id jumpToStart
 id labeled
 id layout
+id layout_bottom_nav
 id left
 id leftToRight
 id legacy
@@ -3268,6 +3275,9 @@ id mtrl_picker_text_input_range_start
 id mtrl_picker_title_text
 id mtrl_view_tag_bottom_padding
 id multiply
+id nav_monitor
+id nav_setting
+id nav_sniffer
 id navigation_bar_item_active_indicator_view
 id navigation_bar_item_icon_container
 id navigation_bar_item_icon_view
@@ -3303,6 +3313,9 @@ id open_search_view_toolbar_container
 id outline
 id outward
 id packed
+id page_monitor
+id page_setting
+id page_sniffer
 id parallax
 id parent
 id parentPanel
@@ -3436,6 +3449,9 @@ id transition_transform
 id triangle
 id tv_data_1
 id tv_data_2
+id tv_nav_monitor
+id tv_nav_setting
+id tv_nav_sniffer
 id unchecked
 id uniform
 id unlabeled

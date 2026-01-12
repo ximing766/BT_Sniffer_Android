@@ -15,7 +15,7 @@
         android:padding="8dp"
         android:textAlignment="inherit"
         android:textColor="@color/black"
-        android:textSize="22sp"
+        android:textSize="28sp"
         tools:text="/dev/ttyS2" />
 
 </layout>

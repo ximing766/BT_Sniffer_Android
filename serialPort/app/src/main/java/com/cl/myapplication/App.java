@@ -5,22 +5,14 @@ import android.app.Application;
 import com.hjq.toast.ToastUtils;
 import com.cl.serialportlibrary.SimpleSerialPortManager;
 
-/**
- * 项目：serialPort
- * 作者：Arry
- * 创建日期：2021/10/20
- * 描述：
- * 修订历史：
- */
+
 public class App extends Application {
 
     @Override
     public void onCreate() {
         super.onCreate();
-        // 初始化 Toast 框架
         ToastUtils.init(this);
         
-        // 使用新的SimpleSerialPortManager进行全局初始化
         new SimpleSerialPortManager.QuickConfig()
                 .setIntervalSleep(50)                    // 读取间隔50ms
                 .setEnableLog(true)                      // 启用日志

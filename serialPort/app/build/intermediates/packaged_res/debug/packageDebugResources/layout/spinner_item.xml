@@ -15,7 +15,7 @@
         android:padding="8dp"
         android:textAlignment="inherit"
         android:textColor="@color/black"
-        android:textSize="22sp"
+        android:textSize="28sp"
         tools:text="/dev/ttyS2"  android:tag="layout/spinner_item_0" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"/>
 
          

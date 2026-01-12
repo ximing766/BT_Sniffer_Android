@@ -73,6 +73,32 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         binding.btnOpen2.setOnClickListener(v -> toggleSerialPort2());
         binding.btnSend2.setOnClickListener(v -> sendData2());
         binding.btnClear2.setOnClickListener(v -> binding.tvData2.setText(""));
+
+        initNavigation();
+    }
+
+    private void initNavigation() {
+        binding.navMonitor.setOnClickListener(v -> switchPage(0));
+        binding.navSniffer.setOnClickListener(v -> switchPage(1));
+        binding.navSetting.setOnClickListener(v -> switchPage(2));
+
+        // Default to page 0
+        switchPage(0);
+    }
+
+    private void switchPage(int index) {
+        // Update Content Visibility
+        binding.pageMonitor.setVisibility(index == 0 ? View.VISIBLE : View.GONE);
+        binding.pageSniffer.setVisibility(index == 1 ? View.VISIBLE : View.GONE);
+        binding.pageSetting.setVisibility(index == 2 ? View.VISIBLE : View.GONE);
+
+        // Update Tab Colors
+        int colorSelected = getResources().getColor(R.color.nav_text_selected);
+        int colorNormal = getResources().getColor(R.color.nav_text_normal);
+
+        binding.tvNavMonitor.setTextColor(index == 0 ? colorSelected : colorNormal);
+        binding.tvNavSniffer.setTextColor(index == 1 ? colorSelected : colorNormal);
+        binding.tvNavSetting.setTextColor(index == 2 ? colorSelected : colorNormal);
     }
     
     private void initData() {

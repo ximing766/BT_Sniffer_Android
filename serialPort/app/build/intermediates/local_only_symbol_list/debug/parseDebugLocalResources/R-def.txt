@@ -3,6 +3,7 @@ local
 array baudrates
 array channels
 array pulses
+color bg_app
 color black
 color colorAccent
 color colorItemGrey
@@ -14,6 +15,10 @@ color color_20ffffff
 color color_888888
 color divider
 color log_bg
+color nav_bg
+color nav_divider
+color nav_text_normal
+color nav_text_selected
 color on_pressed
 color purple_200
 color purple_500
@@ -25,6 +30,7 @@ color teal_200
 color teal_700
 color transparent
 color white
+drawable bg_border_input
 drawable ic_launcher_background
 drawable ic_launcher_foreground
 id btn_clear_1
@@ -40,10 +46,20 @@ id cb_hex_send_1
 id cb_hex_send_2
 id et_send_1
 id et_send_2
+id layout_bottom_nav
+id nav_monitor
+id nav_setting
+id nav_sniffer
+id page_monitor
+id page_setting
+id page_sniffer
 id spinner_device_1
 id spinner_device_2
 id tv_data_1
 id tv_data_2
+id tv_nav_monitor
+id tv_nav_setting
+id tv_nav_sniffer
 layout activity_multi_serial
 layout spinner_default_item
 layout spinner_item

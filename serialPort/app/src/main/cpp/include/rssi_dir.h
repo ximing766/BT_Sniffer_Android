@@ -60,6 +60,17 @@ RSIIDIR_API int   uart_send_cmd(const char* tty_path, int baud, unsigned char ty
 RSIIDIR_API int   uart_send_cmd_with_data(const char* tty_path, int baud, unsigned char type,
                                           const unsigned char* data, unsigned int len);
 
+/*
+ * @param fd The file descriptor of the opened serial port
+ */
+RSIIDIR_API int   uart_send_cmd_fd(int fd, unsigned char type);
+
+/*
+ * @brief Send a command with data by File Descriptor
+ */
+RSIIDIR_API int   uart_send_cmd_with_data_fd(int fd, unsigned char type,
+                                             const unsigned char* data, unsigned int len);
+
 #ifdef __cplusplus
 }
 #endif

@@ -445,7 +445,7 @@
 
             </LinearLayout>
 
-            <!-- Page 2: Sniffer (Placeholder) -->
+            <!-- Page 2: Sniffer -->
             <RelativeLayout
                 android:id="@+id/page_sniffer"
                 android:layout_width="match_parent"
@@ -453,13 +453,7 @@
                 android:background="@color/bg_app"
                 android:visibility="gone">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_centerInParent="true"
-                    android:text="Sniffer 功能开发中..."
-                    android:textColor="@color/secondary_text"
-                    android:textSize="32sp" />
+                <include layout="@layout/layout_sniffer_page" />
             </RelativeLayout>
 
             <!-- Page 3: Setting (Placeholder) -->

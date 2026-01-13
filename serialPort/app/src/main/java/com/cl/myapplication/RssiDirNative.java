@@ -60,4 +60,25 @@ public class RssiDirNative {
      * @return 0 on success, < 0 on error
      */
     public native int uartSendCmdWithData(String ttyPath, int baud, int type, byte[] data, int len);
+
+    /**
+     * Send a fixed command by File Descriptor (Recommended)
+     * Use this if you already have the SerialPort opened in Java.
+     *
+     * @param fd The file descriptor (int) of the serial port
+     * @param type Command type
+     * @return 0 on success, < 0 on error
+     */
+    public native int uartSendCmdFd(int fd, int type);
+
+    /**
+     * Send a command with data by File Descriptor (Recommended)
+     *
+     * @param fd The file descriptor (int) of the serial port
+     * @param type Command type
+     * @param data Data byte array
+     * @param len Length of data
+     * @return 0 on success, < 0 on error
+     */
+    public native int uartSendCmdWithDataFd(int fd, int type, byte[] data, int len);
 }

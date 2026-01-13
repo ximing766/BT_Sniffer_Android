@@ -1,0 +1,153 @@
+package com.cl.myapplication;
+
+import android.app.Activity;
+import android.view.View;
+import android.widget.ImageView;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+public class SnifferPageManager {
+
+    private final Activity mActivity;
+    private final View mRootView;
+    private SnifferDeviceAdapter mAdapter;
+    private BleDevice mSelectedDevice;
+
+    private TextView tvTargetName, tvTargetInfo;
+    private RadarView mRadarView;
+
+    // Regex patterns
+    private static final Pattern PATTERN_MAC = Pattern.compile("MAC=([0-9A-Fa-f]{2}(?::[0-9A-Fa-f]{2}){5})");
+    private static final Pattern PATTERN_RSSI = Pattern.compile("rssi\\s*=\\s*(-?\\d+\\.?\\d*)");
+    private static final Pattern PATTERN_DIST = Pattern.compile("dist\\s*=\\s*(\\d+\\.?\\d*)");
+    private static final Pattern PATTERN_NAME = Pattern.compile("Name\\s*=\\s*(.*?)(?:,|$)");
+
+    public SnifferPageManager(Activity activity, View rootView) {
+        this.mActivity = activity;
+        this.mRootView = rootView;
+        initViews();
+    }
+
+    private void initViews() {
+        RecyclerView rvDevices = mRootView.findViewById(R.id.rv_devices);
+        rvDevices.setLayoutManager(new LinearLayoutManager(mActivity));
+        mAdapter = new SnifferDeviceAdapter();
+        rvDevices.setAdapter(mAdapter);
+
+        tvTargetName = mRootView.findViewById(R.id.tv_target_name);
+        tvTargetInfo = mRootView.findViewById(R.id.tv_target_info);
+        mRadarView = mRootView.findViewById(R.id.radar_view);
+
+        mAdapter.setOnDeviceClickListener(device -> {
+            mSelectedDevice = device;
+            mAdapter.setSelectedMac(device.mac);
+            updateTargetView();
+        });
+    }
+
+    public void onSerialData(int portIndex, String data) {
+        // Data might come in chunks, but assuming line based or sufficient chunks for regex.
+        // For simplicity, we process what we get. Ideally should buffer by lines.
+        // The log shows "ID=..." lines.
+        
+        String[] lines = data.split("\n");
+        for (String line : lines) {
+            parseLine(portIndex, line);
+        }
+    }
+
+    private void parseLine(int portIndex, String line) {
+        Matcher macMatcher = PATTERN_MAC.matcher(line);
+        if (!macMatcher.find()) return;
+        String mac = macMatcher.group(1);
+
+        Matcher rssiMatcher = PATTERN_RSSI.matcher(line);
+        int rssi = -100;
+        if (rssiMatcher.find()) {
+            try {
+                rssi = (int) Float.parseFloat(rssiMatcher.group(1));
+            } catch (NumberFormatException e) {
+                e.printStackTrace();
+            }
+        }
+
+        Matcher distMatcher = PATTERN_DIST.matcher(line);
+        float dist = 0;
+        if (distMatcher.find()) {
+            try {
+                dist = Float.parseFloat(distMatcher.group(1));
+            } catch (NumberFormatException e) {
+                e.printStackTrace();
+            }
+        }
+
+        Matcher nameMatcher = PATTERN_NAME.matcher(line);
+        String name = "Unknown";
+        if (nameMatcher.find()) {
+            name = nameMatcher.group(1).trim();
+        }
+
+        // Create or Update Device
+        BleDevice temp = new BleDevice(mac, name);
+        if (portIndex == 1) { // Port 1 (Serial A)
+            temp.rssiA = rssi;
+            temp.distance = dist; // Assume Port 1 provides primary distance or update from both
+        } else { // Port 2 (Serial B)
+            temp.rssiB = rssi;
+            // temp.distance = dist; // Optionally update distance from Port 2
+        }
+        
+        // Update on UI Thread
+        final float finalDist = dist;
+        mActivity.runOnUiThread(() -> {
+            mAdapter.updateDevice(temp);
+            if (mSelectedDevice != null && mSelectedDevice.mac.equals(mac)) {
+                // Update selected device instance reference from adapter to keep latest data
+                // But here we just update fields of local mSelectedDevice or fetch from adapter
+                if (portIndex == 1) {
+                    mSelectedDevice.rssiA = temp.rssiA;
+                    mSelectedDevice.distance = temp.distance;
+                } else {
+                    mSelectedDevice.rssiB = temp.rssiB;
+                }
+                updateTargetView();
+            }
+        });
+    }
+
+    private void updateTargetView() {
+        if (mSelectedDevice == null) return;
+
+        tvTargetName.setText(mSelectedDevice.name + "\n" + mSelectedDevice.mac);
+        tvTargetInfo.setText(String.format("RSSI A: %d | RSSI B: %d", 
+                mSelectedDevice.rssiA, mSelectedDevice.rssiB));
+        
+        // Calculate Angle
+        if (mSelectedDevice.rssiA != -100 && mSelectedDevice.rssiB != -100) {
+            // Dist is in meters, convert to cm for JNI if needed?
+            // Python: val = float(dist_match.group(1)) * 100
+            // JNI expects cm?
+            // "distCm dist_a or dist_b"
+            float distCm = mSelectedDevice.distance * 100.0f;
+            float angle = RssiDirNative.getInstance().estimateAngle(
+                    (float) mSelectedDevice.rssiA, 
+                    (float) mSelectedDevice.rssiB, 
+                    distCm);
+            
+            mSelectedDevice.angle = angle;
+            
+            if (mRadarView != null) {
+                mRadarView.updateTarget(angle, mSelectedDevice.distance);
+            }
+        }
+    }
+}

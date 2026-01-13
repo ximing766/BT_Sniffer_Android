@@ -1,0 +1,30 @@
+package com.cl.myapplication;
+
+public class BleDevice {
+    public String mac;
+    public String name;
+    public int rssiA = -100; // Port 1
+    public int rssiB = -100; // Port 2
+    public float distance = 0;
+    public long lastUpdate;
+    public float angle = 0;
+
+    public BleDevice(String mac, String name) {
+        this.mac = mac;
+        this.name = name;
+        this.lastUpdate = System.currentTimeMillis();
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+        BleDevice bleDevice = (BleDevice) o;
+        return mac.equals(bleDevice.mac);
+    }
+
+    @Override
+    public int hashCode() {
+        return mac.hashCode();
+    }
+}

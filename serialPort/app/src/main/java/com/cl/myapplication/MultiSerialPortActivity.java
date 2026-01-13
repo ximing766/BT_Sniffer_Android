@@ -51,6 +51,8 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     // 串口 2 状态
     private String selectedDevice2 = "";
     private boolean isPort2Opened = false;
+
+    private SnifferPageManager mSnifferManager;
     
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -84,6 +86,8 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         binding.btnClear2.setOnClickListener(v -> binding.tvData2.setText(""));
 
         initNavigation();
+        
+        mSnifferManager = new SnifferPageManager(this, binding.pageSniffer);
     }
 
     private void initNavigation() {
@@ -211,6 +215,9 @@ public class MultiSerialPortActivity extends AppCompatActivity {
                 @Override
                 public void onDataReceived(String serialId, byte[] data) {
                     processReceivedData(binding.tvData1, binding.cbHexRecv1.isChecked(), data, "RX");
+                    if (mSnifferManager != null) {
+                        mSnifferManager.onSerialData(1, new String(data));
+                    }
                 }
 
                 @Override
@@ -305,6 +312,9 @@ public class MultiSerialPortActivity extends AppCompatActivity {
                 @Override
                 public void onDataReceived(String serialId, byte[] data) {
                     processReceivedData(binding.tvData2, binding.cbHexRecv2.isChecked(), data, "RX");
+                    if (mSnifferManager != null) {
+                        mSnifferManager.onSerialData(2, new String(data));
+                    }
                 }
 
                 @Override

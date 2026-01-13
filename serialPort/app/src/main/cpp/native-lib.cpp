@@ -92,3 +92,35 @@ Java_com_cl_myapplication_RssiDirNative_uartSendCmdWithData(
     env->ReleaseByteArrayElements(data, bytes, 0);
     return result;
 }
+
+extern "C" JNIEXPORT jint JNICALL
+Java_com_cl_myapplication_RssiDirNative_uartSendCmdFd(
+        JNIEnv* env,
+        jobject /* this */,
+        jint fd,
+        jint type) {
+    
+    LOGI("Calling uart_send_cmd_fd with fd=%d, type=%d", fd, type);
+    int result = uart_send_cmd_fd(fd, (unsigned char)type);
+    return result;
+}
+
+extern "C" JNIEXPORT jint JNICALL
+Java_com_cl_myapplication_RssiDirNative_uartSendCmdWithDataFd(
+        JNIEnv* env,
+        jobject /* this */,
+        jint fd,
+        jint type,
+        jbyteArray data,
+        jint len) {
+            
+    jbyte *bytes = env->GetByteArrayElements(data, 0);
+    unsigned char *unsigned_bytes = (unsigned char *)bytes;
+    
+    LOGI("Calling uart_send_cmd_with_data_fd with fd=%d, type=%d, len=%d", fd, type, len);
+    
+    int result = uart_send_cmd_with_data_fd(fd, (unsigned char)type, unsigned_bytes, len);
+    
+    env->ReleaseByteArrayElements(data, bytes, 0);
+    return result;
+}

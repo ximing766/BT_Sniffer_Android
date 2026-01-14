@@ -84,6 +84,7 @@ public class SettingPageManager {
         etFilterId = mRootView.findViewById(R.id.et_filter_id);
         tvFilterList = mRootView.findViewById(R.id.tv_filter_list);
         mRootView.findViewById(R.id.btn_add_filter).setOnClickListener(v -> addFilterId());
+        mRootView.findViewById(R.id.btn_del_filter).setOnClickListener(v -> clearFilterIds());
         mRootView.findViewById(R.id.btn_set_filter).setOnClickListener(v -> sendFilterIds());
 
         // Logs
@@ -184,6 +185,17 @@ public class SettingPageManager {
         } else {
             Toast.makeText(mActivity, "No valid IDs added", Toast.LENGTH_SHORT).show();
         }
+    }
+
+    private void clearFilterIds() {
+        if (filterIds.isEmpty()) {
+            appendLog("Clear Filter: Already Empty");
+            return;
+        }
+        filterIds.clear();
+        updateFilterList();
+        appendLog("Filter IDs Cleared");
+        Toast.makeText(mActivity, "Filter IDs Cleared", Toast.LENGTH_SHORT).show();
     }
 
     private void updateFilterList() {

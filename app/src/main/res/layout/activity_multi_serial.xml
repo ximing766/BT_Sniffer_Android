@@ -182,7 +182,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_weight="1"
-                                    android:background="@color/serial_device" />
+                                    android:background="@drawable/bg_border_input" />
 
                                 <com.google.android.material.button.MaterialButton
                                     android:id="@+id/btn_open_1"
@@ -235,7 +235,6 @@
                                     android:id="@+id/et_send_1"
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
-                                    android:layout_marginLeft="8dp"
                                     android:layout_weight="1"
                                     android:background="@drawable/bg_border_input"
                                     android:hint="Input..."
@@ -322,7 +321,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_weight="1"
-                                    android:background="@color/serial_device" />
+                                    android:background="@drawable/bg_border_input" />
 
                                 <com.google.android.material.button.MaterialButton
                                     android:id="@+id/btn_open_2"
@@ -375,7 +374,6 @@
                                     android:id="@+id/et_send_2"
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
-                                    android:layout_marginLeft="8dp"
                                     android:layout_weight="1"
                                     android:background="@drawable/bg_border_input"
                                     android:hint="Input..."

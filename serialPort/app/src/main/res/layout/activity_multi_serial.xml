@@ -35,13 +35,6 @@
                 android:minHeight="48dp"
                 android:orientation="vertical">
 
-                <ImageView
-                    android:id="@+id/icon_nav_monitor"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:src="@android:drawable/ic_menu_info_details"
-                    app:tint="@color/nav_text_normal" />
-
                 <TextView
                     android:id="@+id/tv_nav_monitor"
                     android:layout_width="wrap_content"
@@ -63,13 +56,6 @@
                 android:minHeight="48dp"
                 android:orientation="vertical">
 
-                <ImageView
-                    android:id="@+id/icon_nav_sniffer"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:src="@android:drawable/ic_menu_search"
-                    app:tint="@color/nav_text_normal" />
-
                 <TextView
                     android:id="@+id/tv_nav_sniffer"
                     android:layout_width="wrap_content"
@@ -90,13 +76,6 @@
                 android:minWidth="48dp"
                 android:minHeight="48dp"
                 android:orientation="vertical">
-
-                <ImageView
-                    android:id="@+id/icon_nav_setting"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:src="@android:drawable/ic_menu_preferences"
-                    app:tint="@color/nav_text_normal" />
 
                 <TextView
                     android:id="@+id/tv_nav_setting"
@@ -148,16 +127,17 @@
                         android:textSize="@dimen/header_text_size"
                         android:textStyle="bold" />
 
-                    <Button
+                    <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_refresh_ports"
                         android:layout_width="wrap_content"
                         android:layout_height="@dimen/control_height"
-                        android:background="@color/colorAccent"
+                        android:backgroundTint="@color/colorAccent"
                         android:minWidth="@dimen/button_min_width"
-                        android:minHeight="48dp"
+                        android:minHeight="36dp"
                         android:text="SYNC"
                         android:textColor="@color/white"
-                        android:textSize="30sp" />
+                        android:textSize="30sp"
+                        app:cornerRadius="10dp" />
 
                 </LinearLayout>
 
@@ -202,22 +182,23 @@
                                     android:layout_width="0dp"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_weight="1"
-                                    android:background="@drawable/bg_border_input" />
+                                    android:background="@color/serial_device" />
 
-                                <Button
+                                <com.google.android.material.button.MaterialButton
                                     android:id="@+id/btn_open_1"
                                     android:layout_width="wrap_content"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_marginLeft="8dp"
-                                    android:background="@color/colorAccent"
+                                    android:backgroundTint="@color/colorAccent"
                                     android:minWidth="@dimen/button_min_width"
-                                    android:minHeight="48dp"
+                                    android:minHeight="36dp"
                                     android:paddingLeft="20dp"
                                     android:paddingRight="20dp"
-                                    android:text="打开"
+                                    android:text="OPEN"
                                     android:textColor="@color/white"
                                     android:textSize="30sp"
-                                    android:textStyle="bold" />
+                                    android:textStyle="bold"
+                                    app:cornerRadius="10dp" />
 
                                 <CheckBox
                                     android:id="@+id/cb_hex_recv_1"
@@ -227,19 +208,20 @@
                                     android:text="HEX"
                                     android:textSize="30sp" />
 
-                                <Button
+                                <com.google.android.material.button.MaterialButton
                                     android:id="@+id/btn_clear_1"
                                     android:layout_width="wrap_content"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_marginLeft="8dp"
-                                    android:background="@color/secondary_text"
+                                    android:backgroundTint="@color/secondary_text"
                                     android:minWidth="@dimen/button_min_width"
-                                    android:minHeight="48dp"
+                                    android:minHeight="36dp"
                                     android:paddingLeft="20dp"
                                     android:paddingRight="20dp"
-                                    android:text="清空"
+                                    android:text="CLER"
                                     android:textColor="@color/white"
-                                    android:textSize="30sp" />
+                                    android:textSize="30sp"
+                                    app:cornerRadius="10dp" />
                             </LinearLayout>
 
                             <LinearLayout
@@ -248,14 +230,7 @@
                                 android:layout_marginTop="12dp"
                                 android:gravity="center_vertical"
                                 android:orientation="horizontal">
-
-                                <CheckBox
-                                    android:id="@+id/cb_hex_send_1"
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="HEX"
-                                    android:textSize="30sp" />
-
+                                
                                 <EditText
                                     android:id="@+id/et_send_1"
                                     android:layout_width="0dp"
@@ -263,24 +238,32 @@
                                     android:layout_marginLeft="8dp"
                                     android:layout_weight="1"
                                     android:background="@drawable/bg_border_input"
-                                    android:hint="输入发送内容..."
+                                    android:hint="Input..."
                                     android:minHeight="@dimen/input_min_height"
                                     android:padding="14dp"
                                     android:textSize="30sp" />
+                                
+                                <CheckBox
+                                    android:id="@+id/cb_hex_send_1"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="HEX"
+                                    android:textSize="30sp" />
 
-                                <Button
+                                <com.google.android.material.button.MaterialButton
                                     android:id="@+id/btn_send_1"
                                     android:layout_width="wrap_content"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_marginLeft="8dp"
-                                    android:background="@color/colorPrimary"
+                                    android:backgroundTint="@color/colorPrimary"
                                     android:minWidth="@dimen/button_min_width"
-                                    android:minHeight="48dp"
+                                    android:minHeight="36dp"
                                     android:paddingLeft="20dp"
                                     android:paddingRight="20dp"
-                                    android:text="发送"
+                                    android:text="SEND"
                                     android:textColor="@color/white"
-                                    android:textSize="30sp" />
+                                    android:textSize="30sp"
+                                    app:cornerRadius="10dp" />
                             </LinearLayout>
                             <!-- MYTODO ScrollView -->
                             <ScrollView     
@@ -339,22 +322,23 @@
                                     android:layout_width="0dp"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_weight="1"
-                                    android:background="@drawable/bg_border_input" />
+                                    android:background="@color/serial_device" />
 
-                                <Button
+                                <com.google.android.material.button.MaterialButton
                                     android:id="@+id/btn_open_2"
                                     android:layout_width="wrap_content"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_marginLeft="8dp"
-                                    android:background="@color/colorAccent"
+                                    android:backgroundTint="@color/colorAccent"
                                     android:minWidth="@dimen/button_min_width"
-                                    android:minHeight="48dp"
+                                    android:minHeight="36dp"
                                     android:paddingLeft="20dp"
                                     android:paddingRight="20dp"
-                                    android:text="打开"
+                                    android:text="OPEN"
                                     android:textColor="@color/white"
                                     android:textSize="30sp"
-                                    android:textStyle="bold" />
+                                    android:textStyle="bold"
+                                    app:cornerRadius="10dp" />
 
                                 <CheckBox
                                     android:id="@+id/cb_hex_recv_2"
@@ -364,19 +348,20 @@
                                     android:text="HEX"
                                     android:textSize="30sp" />
 
-                                <Button
+                                <com.google.android.material.button.MaterialButton
                                     android:id="@+id/btn_clear_2"
                                     android:layout_width="wrap_content"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_marginLeft="8dp"
-                                    android:background="@color/secondary_text"
+                                    android:backgroundTint="@color/secondary_text"
                                     android:minWidth="@dimen/button_min_width"
-                                    android:minHeight="48dp"
+                                    android:minHeight="36dp"
                                     android:paddingLeft="20dp"
                                     android:paddingRight="20dp"
-                                    android:text="清空"
+                                    android:text="CLER"
                                     android:textColor="@color/white"
-                                    android:textSize="30sp" />
+                                    android:textSize="30sp"
+                                    app:cornerRadius="10dp" />
                             </LinearLayout>
 
                             <LinearLayout
@@ -385,14 +370,7 @@
                                 android:layout_marginTop="12dp"
                                 android:gravity="center_vertical"
                                 android:orientation="horizontal">
-
-                                <CheckBox
-                                    android:id="@+id/cb_hex_send_2"
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="HEX"
-                                    android:textSize="30sp" />
-
+                                
                                 <EditText
                                     android:id="@+id/et_send_2"
                                     android:layout_width="0dp"
@@ -400,24 +378,32 @@
                                     android:layout_marginLeft="8dp"
                                     android:layout_weight="1"
                                     android:background="@drawable/bg_border_input"
-                                    android:hint="输入发送内容..."
+                                    android:hint="Input..."
                                     android:minHeight="@dimen/input_min_height"
                                     android:padding="14dp"
                                     android:textSize="30sp" />
+                                
+                                <CheckBox
+                                    android:id="@+id/cb_hex_send_2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="HEX"
+                                    android:textSize="30sp" />
 
-                                <Button
+                                <com.google.android.material.button.MaterialButton
                                     android:id="@+id/btn_send_2"
                                     android:layout_width="wrap_content"
                                     android:layout_height="@dimen/control_height"
                                     android:layout_marginLeft="8dp"
-                                    android:background="@color/colorPrimary"
+                                    android:backgroundTint="@color/colorPrimary"
                                     android:minWidth="@dimen/button_min_width"
-                                    android:minHeight="48dp"
+                                    android:minHeight="36dp"
                                     android:paddingLeft="20dp"
                                     android:paddingRight="20dp"
-                                    android:text="发送"
+                                    android:text="SEND"
                                     android:textColor="@color/white"
-                                    android:textSize="30sp" />
+                                    android:textSize="30sp"
+                                    app:cornerRadius="10dp" />
                             </LinearLayout>
 
                             <ScrollView
@@ -456,7 +442,7 @@
                 <include layout="@layout/layout_sniffer_page" />
             </RelativeLayout>
 
-            <!-- Page 3: Setting (Placeholder) -->
+            <!-- Page 3: Setting -->
             <RelativeLayout
                 android:id="@+id/page_setting"
                 android:layout_width="match_parent"
@@ -464,13 +450,7 @@
                 android:background="@color/bg_app"
                 android:visibility="gone">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_centerInParent="true"
-                    android:text="设置页面"
-                    android:textColor="@color/secondary_text"
-                    android:textSize="32sp" />
+                <include layout="@layout/layout_setting_page" />
             </RelativeLayout>
 
         </FrameLayout>

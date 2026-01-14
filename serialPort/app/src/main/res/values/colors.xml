@@ -16,20 +16,20 @@
     <color name="colorVeryLightBlue">#55a0a7cc</color>
     <color name="colorLightBlue">#ffa0a7cc</color>
 
-    <color name="log_bg">#e5e5e5</color>
+    <color name="log_bg">#E6EDF5</color>
 
     <color name="transparent">#00000000</color>
     <color name="on_pressed">#1F4B6EDC</color>
     <color name="secondary_text">#4B5563</color>
-    <color name="divider">#e5e5e5</color>
-
+    
     <color name="color_888888">#888888</color>
     <color name="color_20ffffff">#20ffffff</color>
 
     <!-- New Colors -->
-    <color name="bg_app">#E9EEF5</color>
+    <color name="bg_app">#F5F7FA</color>
     <color name="bg_surface">#F5F7FC</color>
-    <color name="bg_surface_alt">#FDFBFF</color>
+    <color name="bg_surface_alt">#E6EDF5</color>
+    <color name="divider">#E6EDF5</color>
     <color name="text_primary">#1F2937</color>
     <color name="text_secondary">#4B5563</color>
 
@@ -37,4 +37,18 @@
     <color name="nav_text_selected">@color/colorPrimary</color>
     <color name="nav_text_normal">#667085</color>
     <color name="nav_divider">#D6DEE9</color>
+    <color name="serial_device">#E7EAEF</color>
+
+<!-- #F5F7FA 冷白雾
+#EBF0F5 淡铝灰
+#E6EDF5 晨雾蓝
+#DEE3EB 石板烟
+#E7EAEF 月光灰
+#F0F3F7 晴山灰
+#E4E7EC 铅灰雾
+#D9DFE7 淡铅色
+#E2E6ED 珍珠灰
+#ECEFF4 北欧白
+#D8DDE5 冷石墨 -->
+
 </resources>

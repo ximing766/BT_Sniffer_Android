@@ -147,6 +147,10 @@ public class SerialPortManager extends SerialPort {
     public boolean isOpen() {
         return mFd != null && mFileInputStream != null && mFileOutputStream != null;
     }
+
+    public FileDescriptor getFileDescriptor() {
+        return mFd;
+    }
     
     /**
      * 关闭串口

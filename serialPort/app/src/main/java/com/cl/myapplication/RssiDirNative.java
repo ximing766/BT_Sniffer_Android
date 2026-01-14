@@ -45,6 +45,8 @@ public class RssiDirNative {
      * @param ttyPath Serial port path (e.g., "/dev/ttyS0")
      * @param baud Baud rate
      * @param type Command type (e.g., 0x01 for start scan)
+     * (start/stop/clear/reboot/ota/version)
+     *  0x01,0x02,0x04,0x05,0x10,0x20
      * @return 0 on success, < 0 on error
      */
     public native int uartSendCmd(String ttyPath, int baud, int type);

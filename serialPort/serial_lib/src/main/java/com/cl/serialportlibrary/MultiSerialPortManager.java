@@ -238,6 +238,14 @@ public class MultiSerialPortManager {
         dataCallbacks.remove(serialId);
         serialPortEnums.remove(serialId);
     }
+
+    public java.io.FileDescriptor getSerialPortFileDescriptor(String serialId) {
+        SerialPortManager manager = serialPortManagers.get(serialId);
+        if (manager != null) {
+            return manager.getFileDescriptor();
+        }
+        return null;
+    }
     
     /**
      * 关闭所有串口

@@ -5,7 +5,6 @@ import android.text.TextUtils;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
-import android.widget.ImageView;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -53,6 +52,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     private boolean isPort2Opened = false;
 
     private SnifferPageManager mSnifferManager;
+    private SettingPageManager mSettingManager;
     
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -88,6 +88,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         initNavigation();
         
         mSnifferManager = new SnifferPageManager(this, binding.pageSniffer);
+        mSettingManager = new SettingPageManager(this, binding.pageSetting);
     }
 
     private void initNavigation() {
@@ -112,19 +113,8 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         binding.tvNavMonitor.setTextColor(index == 0 ? colorSelected : colorNormal);
         binding.tvNavSniffer.setTextColor(index == 1 ? colorSelected : colorNormal);
         binding.tvNavSetting.setTextColor(index == 2 ? colorSelected : colorNormal);
-
-        updateSelected(binding.iconNavMonitor, index == 0);
-        updateSelected(binding.iconNavSniffer, index == 1);
-        updateSelected(binding.iconNavSetting, index == 2);
     }
 
-    private void updateSelected(ImageView imageView, boolean selected) {
-        if (imageView == null) return;
-        imageView.setSelected(selected);
-        int color = selected ? getResources().getColor(R.color.nav_text_selected) : getResources().getColor(R.color.nav_text_normal);
-        imageView.setColorFilter(color);
-    }
-    
     private void initData() {
         initDevices();
         setupSpinners();
@@ -134,7 +124,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         SerialPortFinder serialPortFinder = new SerialPortFinder();
         mDevices = serialPortFinder.getAllDevicesPath();
         if (mDevices.length == 0) {
-            mDevices = new String[]{"未找到设备"};
+            mDevices = new String[]{"NO_DEVICE"};
         }
         selectedDevice1 = mDevices[0];
         selectedDevice2 = mDevices[0];
@@ -186,7 +176,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     }
 
     private void openSerialPort1() {
-        if ("未找到设备".equals(selectedDevice1)) {
+        if ("NO_DEVICE".equals(selectedDevice1)) {
             appendLog(binding.tvData1, "打开失败：没有可用串口设备");
             return;
         }
@@ -237,8 +227,8 @@ public class MultiSerialPortActivity extends AppCompatActivity {
 
     private void updateButtonState1() {
         binding.btnOpen1.setText(isPort1Opened ? "关闭" : "打开");
-        binding.btnOpen1.setBackgroundColor(getResources().getColor(
-            isPort1Opened ? R.color.secondary_text : R.color.colorAccent));
+        int color = getResources().getColor(isPort1Opened ? R.color.secondary_text : R.color.colorAccent);
+        binding.btnOpen1.setBackgroundTintList(android.content.res.ColorStateList.valueOf(color));
     }
 
     private void sendData1() {
@@ -283,7 +273,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     }
 
     private void openSerialPort2() {
-        if ("未找到设备".equals(selectedDevice2)) {
+        if ("NO_DEVICE".equals(selectedDevice2)) {
             appendLog(binding.tvData2, "打开失败：没有可用串口设备");
             return;
         }
@@ -334,8 +324,8 @@ public class MultiSerialPortActivity extends AppCompatActivity {
 
     private void updateButtonState2() {
         binding.btnOpen2.setText(isPort2Opened ? "关闭" : "打开");
-        binding.btnOpen2.setBackgroundColor(getResources().getColor(
-            isPort2Opened ? R.color.secondary_text : R.color.colorAccent));
+        int color = getResources().getColor(isPort2Opened ? R.color.secondary_text : R.color.colorAccent);
+        binding.btnOpen2.setBackgroundTintList(android.content.res.ColorStateList.valueOf(color));
     }
 
     private void sendData2() {
@@ -385,14 +375,21 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     private void appendLog(TextView textView, String message) {
         String time = timeFormatter.format(new Date());
         String currentText = textView.getText().toString();
-        String newText = time + " " + message + "\n" + currentText;
+        String newText = currentText + (currentText.isEmpty() ? "" : "\n") + time + " " + message;
         
         // 限制日志长度
         if (newText.length() > 5000) {
-            newText = newText.substring(0, 5000);
+            newText = "...[Truncated]\n" + newText.substring(newText.length() - 4000);
         }
         
         textView.setText(newText);
+
+        // Auto Scroll
+        View parent = (View) textView.getParent();
+        if (parent instanceof android.widget.ScrollView) {
+            final android.widget.ScrollView scrollView = (android.widget.ScrollView) parent;
+            scrollView.post(() -> scrollView.fullScroll(View.FOCUS_DOWN));
+        }
     }
     
     private String bytesToHex(byte[] bytes) {
@@ -423,6 +420,23 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         super.onDestroy();
         closeSerialPort1();
         closeSerialPort2();
+    }
+
+    // Getters for SettingPageManager
+    public String getSelectedDevice1() {
+        return selectedDevice1;
+    }
+
+    public boolean isPort1Opened() {
+        return isPort1Opened;
+    }
+
+    public String getSelectedDevice2() {
+        return selectedDevice2;
+    }
+
+    public boolean isPort2Opened() {
+        return isPort2Opened;
     }
     
     private interface OnSpinnerItemSelectedListener {

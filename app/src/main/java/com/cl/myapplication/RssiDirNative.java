@@ -47,7 +47,7 @@ public class RssiDirNative {
      * @param type Command type (e.g., 0x01 for start scan)
      * (start/stop/clear/reboot/ota/version)
      *  0x01,0x02,0x04,0x05,0x10,0x20
-     * @return 0 on success, < 0 on error
+     * @return Bytes written on success (>0), < 0 on error
      */
     public native int uartSendCmd(String ttyPath, int baud, int type);
 
@@ -59,7 +59,7 @@ public class RssiDirNative {
      * @param type Command type
      * @param data Data byte array
      * @param len Length of data
-     * @return 0 on success, < 0 on error
+     * @return Bytes written on success (>0), < 0 on error
      */
     public native int uartSendCmdWithData(String ttyPath, int baud, int type, byte[] data, int len);
 
@@ -69,7 +69,7 @@ public class RssiDirNative {
      *
      * @param fd The file descriptor (int) of the serial port
      * @param type Command type
-     * @return 0 on success, < 0 on error
+     * @return Bytes written on success (>0), < 0 on error
      */
     public native int uartSendCmdFd(int fd, int type);
 
@@ -80,7 +80,7 @@ public class RssiDirNative {
      * @param type Command type
      * @param data Data byte array
      * @param len Length of data
-     * @return 0 on success, < 0 on error
+     * @return Bytes written on success (>0), < 0 on error
      */
     public native int uartSendCmdWithDataFd(int fd, int type, byte[] data, int len);
 }

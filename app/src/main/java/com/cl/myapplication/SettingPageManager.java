@@ -35,7 +35,7 @@ public class SettingPageManager {
     // Calibration
     private SeekBar seekRssiD0, seekNValue;
     private TextView tvRssiD0, tvNValue;
-    private int valRssiD0 = 50; // Default 50 (-50dBm)
+    private int valRssiD0 = 50; // Default 50 (Range 30-80)
     private int valNValue = 30; // Default 30 (3.0)
 
     // Filter IDs
@@ -126,13 +126,13 @@ public class SettingPageManager {
     }
 
     private void setupCalibration() {
-        // RSSI_D0: 50 ~ 100
-        seekRssiD0.setMax(50); // 0-50
-        seekRssiD0.setProgress(0); // 50
+        // RSSI_D0: 30 ~ 80
+        seekRssiD0.setMax(50); // 0-50 (Range size)
+        seekRssiD0.setProgress(20); // Default 50 (30 + 20)
         seekRssiD0.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override
             public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
-                valRssiD0 = 50 + progress;
+                valRssiD0 = 30 + progress;
                 tvRssiD0.setText("RSSI_D0_ABS: " + valRssiD0 + " dBm");
             }
             @Override public void onStartTrackingTouch(SeekBar seekBar) {}
@@ -292,7 +292,7 @@ public class SettingPageManager {
             }
         }
 
-        if (result == 0) {
+        if (result > 0) {
             Toast.makeText(mActivity, "Command Sent Success", Toast.LENGTH_SHORT).show();
         } else {
             Toast.makeText(mActivity, "Command Failed: " + result, Toast.LENGTH_SHORT).show();

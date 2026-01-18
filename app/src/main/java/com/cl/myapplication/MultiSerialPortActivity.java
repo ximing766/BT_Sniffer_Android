@@ -51,6 +51,10 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     private String selectedDevice2 = "";
     private boolean isPort2Opened = false;
 
+    // Buffers for sticky packets processing
+    private StringBuilder mBuffer1 = new StringBuilder();
+    private StringBuilder mBuffer2 = new StringBuilder();
+
     private SnifferPageManager mSnifferManager;
     private SettingPageManager mSettingManager;
     
@@ -204,10 +208,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
             new MultiSerialPortManager.OnSerialPortDataCallback() {
                 @Override
                 public void onDataReceived(String serialId, byte[] data) {
-                    processReceivedData(binding.tvData1, binding.cbHexRecv1.isChecked(), data, "RX");
-                    if (mSnifferManager != null) {
-                        mSnifferManager.onSerialData(1, new String(data));
-                    }
+                    handleReceivedData(data, mBuffer1, binding.tvData1, binding.cbHexRecv1.isChecked(), 1);
                 }
 
                 @Override
@@ -301,10 +302,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
             new MultiSerialPortManager.OnSerialPortDataCallback() {
                 @Override
                 public void onDataReceived(String serialId, byte[] data) {
-                    processReceivedData(binding.tvData2, binding.cbHexRecv2.isChecked(), data, "RX");
-                    if (mSnifferManager != null) {
-                        mSnifferManager.onSerialData(2, new String(data));
-                    }
+                    handleReceivedData(data, mBuffer2, binding.tvData2, binding.cbHexRecv2.isChecked(), 2);
                 }
 
                 @Override
@@ -360,6 +358,50 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     }
 
     // ================= 通用工具方法 =================
+
+    /**
+     * Handle received data with buffering for ASCII mode to fix split logs
+     */
+    private void handleReceivedData(byte[] data, StringBuilder buffer, TextView textView, boolean isHexMode, int portIndex) {
+        if (isHexMode) {
+            // Hex mode: process directly without buffering
+            processReceivedData(textView, true, data, "RX");
+            if (mSnifferManager != null) {
+                // Pass raw string for compatibility, though Sniffer likely expects lines
+                mSnifferManager.onSerialData(portIndex, new String(data));
+            }
+        } else {
+            // ASCII mode: buffer and split by newline
+            synchronized (buffer) {
+                buffer.append(new String(data));
+                int index;
+                while ((index = buffer.indexOf("\n")) != -1) {
+                    String line = buffer.substring(0, index + 1); // Include newline
+                    String cleanLine = line.trim();
+                    if (!cleanLine.isEmpty()) {
+                        final String log = "RX: " + cleanLine;
+                        runOnUiThread(() -> appendLog(textView, log));
+
+                        if (mSnifferManager != null) {
+                            mSnifferManager.onSerialData(portIndex, line);
+                        }
+                    }
+                    buffer.delete(0, index + 1);
+                }
+
+                // Prevent buffer overflow
+                if (buffer.length() > 4096) {
+                    String remaining = buffer.toString();
+                    final String log = "RX: " + remaining;
+                    runOnUiThread(() -> appendLog(textView, log));
+                    if (mSnifferManager != null) {
+                        mSnifferManager.onSerialData(portIndex, remaining);
+                    }
+                    buffer.setLength(0);
+                }
+            }
+        }
+    }
 
     private void processReceivedData(TextView textView, boolean isHexMode, byte[] data, String type) {
         String displayText;

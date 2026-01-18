@@ -40,10 +40,15 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
             // Update fields
             existing.rssiA = device.rssiA != -100 ? device.rssiA : existing.rssiA;
             existing.rssiB = device.rssiB != -100 ? device.rssiB : existing.rssiB;
-            existing.distance = device.distance;
+            // Only update distance if it's valid (>= 0)
+            if (device.distance >= 0) {
+                existing.distance = device.distance;
+            }
             existing.lastUpdate = device.lastUpdate;
             notifyItemChanged(index);
         } else {
+            // New device, ensure distance is not -1 for UI
+            if (device.distance < 0) device.distance = 0;
             mDevices.add(device);
             notifyItemInserted(mDevices.size() - 1);
         }

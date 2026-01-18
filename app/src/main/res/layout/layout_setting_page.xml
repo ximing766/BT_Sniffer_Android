@@ -205,8 +205,6 @@
                     android:minHeight="26dp"
                     android:thumbTint="@color/colorPrimary"
                     android:progressTint="@color/colorPrimary"
-                    android:scaleY="1.5"
-                    android:scaleX="1.5"
                     android:paddingStart="16dp"
                     android:paddingEnd="16dp" />
                 <!-- scaleY/scaleX to make seekbar thicker/bolder -->
@@ -231,8 +229,6 @@
                     android:minHeight="26dp"
                     android:thumbTint="@color/colorAccent"
                     android:progressTint="@color/colorAccent"
-                    android:scaleY="1.5"
-                    android:scaleX="1.5"
                     android:paddingStart="16dp"
                     android:paddingEnd="16dp" />
 

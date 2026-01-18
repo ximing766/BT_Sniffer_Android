@@ -81,7 +81,7 @@ public class SnifferPageManager {
         }
 
         Matcher distMatcher = PATTERN_DIST.matcher(line);
-        float dist = 0;
+        float dist = -1; // Sentinel value indicating not found
         if (distMatcher.find()) {
             try {
                 dist = Float.parseFloat(distMatcher.group(1));
@@ -98,9 +98,13 @@ public class SnifferPageManager {
 
         // Create or Update Device
         BleDevice temp = new BleDevice(mac, name);
+        temp.distance = -1; // Initialize as invalid
+        
         if (portIndex == 1) { // Port 1 (Serial A)
             temp.rssiA = rssi;
-            temp.distance = dist; // Assume Port 1 provides primary distance or update from both
+            if (dist >= 0) {
+                temp.distance = dist; // Only set if valid
+            }
         } else { // Port 2 (Serial B)
             temp.rssiB = rssi;
             // temp.distance = dist; // Optionally update distance from Port 2
@@ -115,7 +119,9 @@ public class SnifferPageManager {
                 // But here we just update fields of local mSelectedDevice or fetch from adapter
                 if (portIndex == 1) {
                     mSelectedDevice.rssiA = temp.rssiA;
-                    mSelectedDevice.distance = temp.distance;
+                    if (temp.distance >= 0) {
+                        mSelectedDevice.distance = temp.distance;
+                    }
                 } else {
                     mSelectedDevice.rssiB = temp.rssiB;
                 }
@@ -131,6 +137,13 @@ public class SnifferPageManager {
         tvTargetInfo.setText(String.format("RSSI A: %d | RSSI B: %d", 
                 mSelectedDevice.rssiA, mSelectedDevice.rssiB));
         
+        // Buzzer Control
+        if (mSelectedDevice.distance >= 0 && mSelectedDevice.distance < 1.0f) {
+            BuzzerUtil.setBuzzer(true);
+        } else {
+            BuzzerUtil.setBuzzer(false);
+        }
+
         // Calculate Angle
         if (mSelectedDevice.rssiA != -100 && mSelectedDevice.rssiB != -100) {
             // Dist is in meters, convert to cm for JNI if needed?

@@ -38,8 +38,9 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:text="RSSI: --"
-                android:textColor="@color/text_secondary"
-                android:textSize="28sp" />
+                android:textColor="@color/colorPrimary"
+                android:textSize="30sp" 
+                android:textStyle="bold" />
 
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"

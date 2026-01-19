@@ -1,6 +1,8 @@
 package com.cl.myapplication;
 
 import android.app.Activity;
+import android.content.Context;
+import android.content.SharedPreferences;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
@@ -27,6 +29,7 @@ public class SnifferPageManager {
 
     // Regex patterns
     private static final Pattern PATTERN_MAC = Pattern.compile("MAC=([0-9A-Fa-f]{2}(?::[0-9A-Fa-f]{2}){5})");
+    private static final Pattern PATTERN_ID = Pattern.compile("ID=([^\\s,]+)");
     private static final Pattern PATTERN_RSSI = Pattern.compile("rssi\\s*=\\s*(-?\\d+\\.?\\d*)");
     private static final Pattern PATTERN_DIST = Pattern.compile("dist\\s*=\\s*(\\d+\\.?\\d*)");
     private static final Pattern PATTERN_NAME = Pattern.compile("Name\\s*=\\s*(.*?)(?:,|$)");
@@ -96,18 +99,29 @@ public class SnifferPageManager {
             name = nameMatcher.group(1).trim();
         }
 
+        String deviceId = null;
+        Matcher idMatcher = PATTERN_ID.matcher(line);
+        if (idMatcher.find()) {
+            deviceId = idMatcher.group(1).trim();
+        }
+
         // Create or Update Device
         BleDevice temp = new BleDevice(mac, name);
+        temp.deviceId = deviceId;
         temp.distance = -1; // Initialize as invalid
+        temp.distA = -1;
+        temp.distB = -1;
         
         if (portIndex == 1) { // Port 1 (Serial A)
             temp.rssiA = rssi;
             if (dist >= 0) {
-                temp.distance = dist; // Only set if valid
+                temp.distA = dist;
             }
         } else { // Port 2 (Serial B)
             temp.rssiB = rssi;
-            // temp.distance = dist; // Optionally update distance from Port 2
+            if (dist >= 0) {
+                temp.distB = dist;
+            }
         }
         
         // Update on UI Thread
@@ -119,12 +133,29 @@ public class SnifferPageManager {
                 // But here we just update fields of local mSelectedDevice or fetch from adapter
                 if (portIndex == 1) {
                     mSelectedDevice.rssiA = temp.rssiA;
-                    if (temp.distance >= 0) {
-                        mSelectedDevice.distance = temp.distance;
+                    if (temp.distA >= 0) {
+                        mSelectedDevice.distA = temp.distA;
                     }
                 } else {
                     mSelectedDevice.rssiB = temp.rssiB;
+                    if (temp.distB >= 0) {
+                        mSelectedDevice.distB = temp.distB;
+                    }
                 }
+                
+                if (temp.deviceId != null) {
+                    mSelectedDevice.deviceId = temp.deviceId;
+                }
+
+                // Recalculate Average for Selected Device
+                if (mSelectedDevice.distA >= 0 && mSelectedDevice.distB >= 0) {
+                    mSelectedDevice.distance = (mSelectedDevice.distA + mSelectedDevice.distB) / 2.0f;
+                } else if (mSelectedDevice.distA >= 0) {
+                    mSelectedDevice.distance = mSelectedDevice.distA;
+                } else if (mSelectedDevice.distB >= 0) {
+                    mSelectedDevice.distance = mSelectedDevice.distB;
+                }
+                
                 updateTargetView();
             }
         });
@@ -137,8 +168,12 @@ public class SnifferPageManager {
         tvTargetInfo.setText(String.format("RSSI A: %d | RSSI B: %d", 
                 mSelectedDevice.rssiA, mSelectedDevice.rssiB));
         
-        // Buzzer Control
-        if (mSelectedDevice.distance >= 0 && mSelectedDevice.distance < 1.0f) {
+        // BM:Buzzer Control
+        // Requirement: Only trigger if BOTH ports have valid distance AND average < 0.7m
+        SharedPreferences prefs = mActivity.getSharedPreferences("AppConfig", Context.MODE_PRIVATE);
+        boolean isBuzzerEnabled = prefs.getBoolean("pref_buzzer_enabled", true);
+
+        if (isBuzzerEnabled && mSelectedDevice.distA >= 0 && mSelectedDevice.distB >= 0 && mSelectedDevice.distance < 1.0f) {
             BuzzerUtil.setBuzzer(true);
         } else {
             BuzzerUtil.setBuzzer(false);

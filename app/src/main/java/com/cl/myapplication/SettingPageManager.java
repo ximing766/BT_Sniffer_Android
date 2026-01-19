@@ -1,6 +1,8 @@
 package com.cl.myapplication;
 
 import android.app.Activity;
+import android.content.Context;
+import android.content.SharedPreferences;
 import android.text.TextUtils;
 import android.view.View;
 import android.widget.AdapterView;
@@ -8,6 +10,7 @@ import android.widget.ArrayAdapter;
 import android.widget.EditText;
 import android.widget.SeekBar;
 import android.widget.Spinner;
+import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -29,6 +32,7 @@ public class SettingPageManager {
     private final MultiSerialPortActivity mHostActivity;
 
     private Spinner spinnerTargetPort;
+    private Switch switchBuzzer;
     private String selectedPortPath = "";
     private String[] mDevices;
 
@@ -62,6 +66,15 @@ public class SettingPageManager {
     private void initViews() {
         spinnerTargetPort = mRootView.findViewById(R.id.spinner_target_port);
         
+        // App Settings
+        switchBuzzer = mRootView.findViewById(R.id.switch_buzzer);
+        SharedPreferences prefs = mActivity.getSharedPreferences("AppConfig", Context.MODE_PRIVATE);
+        boolean isBuzzerEnabled = prefs.getBoolean("pref_buzzer_enabled", true);
+        switchBuzzer.setChecked(isBuzzerEnabled);
+        switchBuzzer.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            prefs.edit().putBoolean("pref_buzzer_enabled", isChecked).apply();
+        });
+
         // General Commands
         setupCmdButton(R.id.btn_cmd_start, 0x01);
         setupCmdButton(R.id.btn_cmd_stop, 0x02);

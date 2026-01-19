@@ -3,9 +3,12 @@ package com.cl.myapplication;
 public class BleDevice {
     public String mac;
     public String name;
+    public String deviceId; // New Field for Device ID
     public int rssiA = -100; // Port 1
     public int rssiB = -100; // Port 2
-    public float distance = 0;
+    public float distA = -1; // Port 1 Distance
+    public float distB = -1; // Port 2 Distance
+    public float distance = 0; // Average Distance
     public long lastUpdate;
     public float angle = 0;
 

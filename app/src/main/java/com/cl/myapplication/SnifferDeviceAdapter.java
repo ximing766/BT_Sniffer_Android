@@ -40,15 +40,39 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
             // Update fields
             existing.rssiA = device.rssiA != -100 ? device.rssiA : existing.rssiA;
             existing.rssiB = device.rssiB != -100 ? device.rssiB : existing.rssiB;
-            // Only update distance if it's valid (>= 0)
-            if (device.distance >= 0) {
-                existing.distance = device.distance;
+            
+            if (device.deviceId != null) {
+                existing.deviceId = device.deviceId;
             }
+
+            // Update distA / distB
+            if (device.distA >= 0) existing.distA = device.distA;
+            if (device.distB >= 0) existing.distB = device.distB;
+            
+            // Recalculate Average
+            if (existing.distA >= 0 && existing.distB >= 0) {
+                existing.distance = (existing.distA + existing.distB) / 2.0f;
+            } else if (existing.distA >= 0) {
+                existing.distance = existing.distA;
+            } else if (existing.distB >= 0) {
+                existing.distance = existing.distB;
+            }
+            
             existing.lastUpdate = device.lastUpdate;
             notifyItemChanged(index);
         } else {
-            // New device, ensure distance is not -1 for UI
-            if (device.distance < 0) device.distance = 0;
+            // New device
+            // Ensure distance is calculated
+             if (device.distA >= 0 && device.distB >= 0) {
+                device.distance = (device.distA + device.distB) / 2.0f;
+            } else if (device.distA >= 0) {
+                device.distance = device.distA;
+            } else if (device.distB >= 0) {
+                device.distance = device.distB;
+            } else {
+                device.distance = 0;
+            }
+            
             mDevices.add(device);
             notifyItemInserted(mDevices.size() - 1);
         }
@@ -69,10 +93,11 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
     @Override
     public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
         BleDevice device = mDevices.get(position);
-        holder.tvName.setText(device.name);
-        holder.tvMac.setText(device.mac);
-        holder.tvRssiA.setText(String.format(Locale.getDefault(), "RSSI A: %d", device.rssiA));
-        holder.tvRssiB.setText(String.format(Locale.getDefault(), "RSSI B: %d", device.rssiB));
+        holder.tvName.setText(device.name != null && !device.name.isEmpty() ? device.name : "Unknown");
+        // Display Device ID if available, otherwise MAC
+        holder.tvMac.setText(device.deviceId != null ? device.deviceId : device.mac);
+        holder.tvRssiA.setText("RSSI A: " + device.rssiA);
+        holder.tvRssiB.setText("RSSI B: " + device.rssiB);
         holder.tvDist.setText(String.format(Locale.getDefault(), "Dist: %.1fm", device.distance));
 
         boolean isSelected = device.mac.equals(mSelectedMac);

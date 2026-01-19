@@ -9,9 +9,7 @@ public class RssiDirNative {
         }
     }
 
-    // 单例模式，或者直接使用静态方法
     private static final RssiDirNative INSTANCE = new RssiDirNative();
-
     public static RssiDirNative getInstance() {
         return INSTANCE;
     }

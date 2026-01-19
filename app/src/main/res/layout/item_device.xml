@@ -35,7 +35,7 @@
                 android:id="@+id/tv_mac"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="00:00:00:00:00:00"
+                android:text="Device ID: --"
                 android:textColor="@color/text_secondary"
                 android:textSize="28sp" />
         </LinearLayout>
@@ -52,6 +52,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="RSSI A: -100"
+                android:textSize="28sp"
                 android:textColor="@color/secondary_text" />
 
             <TextView
@@ -60,6 +61,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="RSSI B: -100"
+                android:textSize="28sp"
                 android:textColor="@color/secondary_text" />
 
             <TextView
@@ -69,6 +71,7 @@
                 android:layout_weight="1"
                 android:gravity="end"
                 android:text="Dist: 0.0m"
+                android:textSize="28sp"
                 android:textColor="@color/secondary_text" />
         </LinearLayout>
 

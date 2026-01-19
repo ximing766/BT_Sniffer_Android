@@ -31,8 +31,8 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     private static final String PORT_1_ID = "PORT_1";
     private static final String PORT_2_ID = "PORT_2";
     
-    // 固定参数
-    private static final int BAUDRATE = 115200;
+    // BM: 串口波特率
+    private static final int BAUDRATE = 460800;
     private static final int DATABITS = 8;
     private static final int PARITY = 0; // NONE
     private static final int STOPBITS = 1;
@@ -178,7 +178,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
             openSerialPort1();
         }
     }
-
+    // BM:打开串口
     private void openSerialPort1() {
         if ("NO_DEVICE".equals(selectedDevice1)) {
             appendLog(binding.tvData1, "打开失败：没有可用串口设备");

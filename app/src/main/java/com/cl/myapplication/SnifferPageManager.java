@@ -133,11 +133,13 @@ public class SnifferPageManager {
                 // But here we just update fields of local mSelectedDevice or fetch from adapter
                 if (portIndex == 1) {
                     mSelectedDevice.rssiA = temp.rssiA;
+                    mSelectedDevice.hasNewRssiA = true;
                     if (temp.distA >= 0) {
                         mSelectedDevice.distA = temp.distA;
                     }
                 } else {
                     mSelectedDevice.rssiB = temp.rssiB;
+                    mSelectedDevice.hasNewRssiB = true;
                     if (temp.distB >= 0) {
                         mSelectedDevice.distB = temp.distB;
                     }
@@ -180,7 +182,10 @@ public class SnifferPageManager {
         }
 
         // Calculate Angle
-        if (mSelectedDevice.rssiA != -100 && mSelectedDevice.rssiB != -100) {
+        // Only calculate if BOTH RSSI values have been updated in this cycle
+        if (mSelectedDevice.rssiA != -100 && mSelectedDevice.rssiB != -100 
+                && mSelectedDevice.hasNewRssiA && mSelectedDevice.hasNewRssiB) {
+            
             // Dist is in meters, convert to cm for JNI if needed?
             // Python: val = float(dist_match.group(1)) * 100
             // JNI expects cm?
@@ -196,6 +201,10 @@ public class SnifferPageManager {
             if (mRadarView != null) {
                 mRadarView.updateTarget(angle, mSelectedDevice.distance);
             }
+
+            // Reset flags after calculation
+            mSelectedDevice.hasNewRssiA = false;
+            mSelectedDevice.hasNewRssiB = false;
         }
     }
 }

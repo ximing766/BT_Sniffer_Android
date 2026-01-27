@@ -64,8 +64,6 @@
                         android:id="@+id/switch_buzzer"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:scaleX="1.5"
-                        android:scaleY="1.5"
                         android:thumbTint="@color/colorPrimary"
                         android:trackTint="#A0A0A0" />
                 </LinearLayout>

@@ -12,6 +12,10 @@ public class BleDevice {
     public long lastUpdate;
     public float angle = 0;
 
+    // Flags for synchronized angle calculation
+    public boolean hasNewRssiA = false;
+    public boolean hasNewRssiB = false;
+
     public BleDevice(String mac, String name) {
         this.mac = mac;
         this.name = name;

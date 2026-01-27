@@ -10,6 +10,8 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
 
@@ -30,6 +32,7 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
     public void setDevices(List<BleDevice> devices) {
         mDevices.clear();
         mDevices.addAll(devices);
+        sortDevices();
         notifyDataSetChanged();
     }
 
@@ -59,7 +62,6 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
             }
             
             existing.lastUpdate = device.lastUpdate;
-            notifyItemChanged(index);
         } else {
             // New device
             // Ensure distance is calculated
@@ -74,8 +76,22 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
             }
             
             mDevices.add(device);
-            notifyItemInserted(mDevices.size() - 1);
         }
+        
+        sortDevices();
+        notifyDataSetChanged();
+    }
+
+    private void sortDevices() {
+        Collections.sort(mDevices, new Comparator<BleDevice>() {
+            @Override
+            public int compare(BleDevice d1, BleDevice d2) {
+                // Sort by max RSSI descending
+                int maxRssi1 = Math.max(d1.rssiA, d1.rssiB);
+                int maxRssi2 = Math.max(d2.rssiA, d2.rssiB);
+                return Integer.compare(maxRssi2, maxRssi1);
+            }
+        });
     }
 
     public void setSelectedMac(String mac) {

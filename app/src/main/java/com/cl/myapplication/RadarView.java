@@ -38,6 +38,7 @@ public class RadarView extends View {
     // Animation
     private float mScanAngle = 0f;
     private ValueAnimator mScanAnimator;
+    private ValueAnimator mAngleAnimator;
 
     public RadarView(Context context) {
         super(context);
@@ -141,18 +142,35 @@ public class RadarView extends View {
         if (mScanAnimator != null) {
             mScanAnimator.cancel();
         }
+        if (mAngleAnimator != null) {
+            mAngleAnimator.cancel();
+        }
     }
 
     /**
      * Update target position
-     * @param angle Degrees, positive = right
+     * @param targetAngle Degrees, positive = right
      * @param distanceMeters Distance in meters
      */
-    public void updateTarget(float angle, float distanceMeters) {
-        mAngle = angle;
+    public void updateTarget(float targetAngle, float distanceMeters) {
         mDistanceCm = distanceMeters * 100f; // Convert to CM
         mHasTarget = true;
-        // invalidate() is already called by animation loop, but good to ensure
+        
+        if (Math.abs(targetAngle - mAngle) > 0.5f) {
+            if (mAngleAnimator != null && mAngleAnimator.isRunning()) {
+                mAngleAnimator.cancel();
+            }
+            
+            mAngleAnimator = ValueAnimator.ofFloat(mAngle, targetAngle);
+            mAngleAnimator.setDuration(300); // BM : 300ms smooth transition
+            mAngleAnimator.setInterpolator(new android.view.animation.DecelerateInterpolator());
+            mAngleAnimator.addUpdateListener(animation -> {
+                mAngle = (float) animation.getAnimatedValue();
+            });
+            mAngleAnimator.start();
+        } else {
+            mAngle = targetAngle;
+        }
     }
 
     @Override

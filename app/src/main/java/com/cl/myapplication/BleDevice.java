@@ -11,6 +11,7 @@ public class BleDevice {
     public float distance = 0; // Average Distance
     public long lastUpdate;
     public float angle = 0;
+    public float lastAngle = 0; // Cache for hysteresis filter
 
     // Flags for synchronized angle calculation
     public boolean hasNewRssiA = false;

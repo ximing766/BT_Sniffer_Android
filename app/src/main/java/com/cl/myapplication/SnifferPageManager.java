@@ -7,6 +7,8 @@ import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
+import android.os.Handler;
+import android.os.Looper;
 
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
@@ -26,6 +28,47 @@ public class SnifferPageManager {
 
     private TextView tvTargetName, tvTargetInfo;
     private RadarView mRadarView;
+
+    private Handler mBuzzerHandler = new Handler(Looper.getMainLooper());
+    private int mCurrentBuzzerState = 0; // 0: OFF, 1: ON, 2: INTERMITTENT
+    private static final int STATE_OFF = 0;
+    private static final int STATE_ON = 1;
+    private static final int STATE_INTERMITTENT = 2;
+
+    private Runnable mIntermittentRunnable = new Runnable() {
+        @Override
+        public void run() {
+            if (mCurrentBuzzerState != STATE_INTERMITTENT) return;
+            if (mActivity.isFinishing()) {
+                setBuzzerState(STATE_OFF);
+                return;
+            }
+
+            BuzzerUtil.setBuzzer(true);
+            mBuzzerHandler.postDelayed(() -> {
+                if (mCurrentBuzzerState == STATE_INTERMITTENT) {
+                    BuzzerUtil.setBuzzer(false);
+                }
+            }, 100); // Short beep for "light" effect
+
+            mBuzzerHandler.postDelayed(this, 1000); // 1s interval
+        }
+    };
+
+    private void setBuzzerState(int state) {
+        if (mCurrentBuzzerState == state) return;
+
+        mCurrentBuzzerState = state;
+        mBuzzerHandler.removeCallbacks(mIntermittentRunnable);
+
+        if (state == STATE_ON) {
+            BuzzerUtil.setBuzzer(true);
+        } else if (state == STATE_OFF) {
+            BuzzerUtil.setBuzzer(false);
+        } else if (state == STATE_INTERMITTENT) {
+            mIntermittentRunnable.run();
+        }
+    }
 
     // Regex patterns
     private static final Pattern PATTERN_MAC = Pattern.compile("MAC=([0-9A-Fa-f]{2}(?::[0-9A-Fa-f]{2}){5})");
@@ -171,14 +214,19 @@ public class SnifferPageManager {
                 mSelectedDevice.rssiA, mSelectedDevice.rssiB));
         
         // BM:Buzzer Control
-        // Requirement: Only trigger if BOTH ports have valid distance AND average < 0.7m
         SharedPreferences prefs = mActivity.getSharedPreferences("AppConfig", Context.MODE_PRIVATE);
         boolean isBuzzerEnabled = prefs.getBoolean("pref_buzzer_enabled", true);
 
-        if (isBuzzerEnabled && mSelectedDevice.distA >= 0 && mSelectedDevice.distB >= 0 && mSelectedDevice.distance < 1.0f) {
-            BuzzerUtil.setBuzzer(true);
+        if (isBuzzerEnabled && mSelectedDevice.distA >= 0 && mSelectedDevice.distB >= 0) {
+            int targetState = STATE_OFF;
+            if (mSelectedDevice.distance < 1.0f) {
+                targetState = STATE_ON;
+            } else if (mSelectedDevice.distance < 2.0f) {
+                targetState = STATE_INTERMITTENT;
+            }
+            setBuzzerState(targetState);
         } else {
-            BuzzerUtil.setBuzzer(false);
+            setBuzzerState(STATE_OFF);
         }
 
         // Calculate Angle
@@ -186,20 +234,38 @@ public class SnifferPageManager {
         if (mSelectedDevice.rssiA != -100 && mSelectedDevice.rssiB != -100 
                 && mSelectedDevice.hasNewRssiA && mSelectedDevice.hasNewRssiB) {
             
-            // Dist is in meters, convert to cm for JNI if needed?
-            // Python: val = float(dist_match.group(1)) * 100
-            // JNI expects cm?
-            // "distCm dist_a or dist_b"
             float distCm = mSelectedDevice.distance * 100.0f;
             float angle = RssiDirNative.getInstance().estimateAngle(
                     (float) mSelectedDevice.rssiA, 
                     (float) mSelectedDevice.rssiB, 
                     distCm);
+
+            // Hysteresis: Only update if change > 5 degrees to avoid jitter
+            // especially between left/right quadrants
+            float diff = Math.abs(angle - mSelectedDevice.lastAngle);
+            if (diff > 180) diff = 360 - diff;
+
+            // 基础阈值
+            float threshold = 5.0f;
             
-            mSelectedDevice.angle = angle;
+            // 特殊处理 0 度左右 (左右象限切换)
+            // 如果跨越了 0 度线 (从 Q4 到 Q1 或 Q1 到 Q4)，增加阈值以避免频繁跳变
+            boolean crossZero = (mSelectedDevice.lastAngle > 270 && angle < 90) || 
+                                (mSelectedDevice.lastAngle < 90 && angle > 270);
+            
+            if (crossZero) {
+                threshold = 10.0f; // 增加到 10 度，增强 0 度附近的粘性
+            }
+
+            if (diff > threshold) {
+                mSelectedDevice.angle = angle;
+                mSelectedDevice.lastAngle = angle;
+            } else {
+                mSelectedDevice.angle = mSelectedDevice.lastAngle;
+            }
             
             if (mRadarView != null) {
-                mRadarView.updateTarget(angle, mSelectedDevice.distance);
+                mRadarView.updateTarget(mSelectedDevice.angle, mSelectedDevice.distance);
             }
 
             // Reset flags after calculation

@@ -1,5 +1,6 @@
 package com.cl.myapplication;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.View;
@@ -32,7 +33,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     private static final String PORT_2_ID = "PORT_2";
     
     // BM: 串口波特率
-    private static final int BAUDRATE = 460800;
+    private static final int BAUDRATE = 921600;
     private static final int DATABITS = 8;
     private static final int PARITY = 0; // NONE
     private static final int STOPBITS = 1;
@@ -65,6 +66,9 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         
         initViews();
         initData();
+        
+        // Start Foreground Service
+        startService(new Intent(this, SerialService.class));
         
         // MYTODO: JNI Test
         int selfTestResult = RssiDirNative.getInstance().selfTest();

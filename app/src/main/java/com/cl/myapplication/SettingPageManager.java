@@ -297,7 +297,7 @@ public class SettingPageManager {
         } else {
             // Use Path (Not opened in App)
             // Assuming default baudrate 115200 as per Activity
-            int baud = 115200;
+            int baud = 460800;
             if (data == null) {
                 result = RssiDirNative.getInstance().uartSendCmd(selectedPortPath, baud, type);
             } else {

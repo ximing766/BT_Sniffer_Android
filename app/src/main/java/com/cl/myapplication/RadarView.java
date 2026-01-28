@@ -39,6 +39,15 @@ public class RadarView extends View {
     private float mScanAngle = 0f;
     private ValueAnimator mScanAnimator;
     private ValueAnimator mAngleAnimator;
+    private ValueAnimator mDistAnimator; // [新增] 距离动画
+    
+    // Display values (animated)
+    private float mDisplayedAngle = 0f;
+    private float mDisplayedDistCm = 0f;
+    
+    // Target values (raw)
+    private float mTargetAngle = 0f;
+    private float mTargetDistCm = 0f;
 
     public RadarView(Context context) {
         super(context);
@@ -139,12 +148,9 @@ public class RadarView extends View {
     @Override
     protected void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        if (mScanAnimator != null) {
-            mScanAnimator.cancel();
-        }
-        if (mAngleAnimator != null) {
-            mAngleAnimator.cancel();
-        }
+        if (mScanAnimator != null) mScanAnimator.cancel();
+        if (mAngleAnimator != null) mAngleAnimator.cancel();
+        if (mDistAnimator != null) mDistAnimator.cancel();
     }
 
     /**
@@ -153,24 +159,54 @@ public class RadarView extends View {
      * @param distanceMeters Distance in meters
      */
     public void updateTarget(float targetAngle, float distanceMeters) {
-        mDistanceCm = distanceMeters * 100f; // Convert to CM
+        float newDistCm = distanceMeters * 100f;
         mHasTarget = true;
         
-        if (Math.abs(targetAngle - mAngle) > 0.5f) {
+        // 1. Angle Animation (Existing logic optimized)
+        // Normalize angles to 0-360 for consistent math
+        float currentAngle = mDisplayedAngle;
+        float diff = targetAngle - currentAngle;
+        while (diff < -180) diff += 360;
+        while (diff > 180) diff -= 360;
+        float optimizedTargetAngle = currentAngle + diff;
+
+        if (Math.abs(optimizedTargetAngle - currentAngle) > 0.5f) {
             if (mAngleAnimator != null && mAngleAnimator.isRunning()) {
                 mAngleAnimator.cancel();
             }
-            
-            mAngleAnimator = ValueAnimator.ofFloat(mAngle, targetAngle);
-            mAngleAnimator.setDuration(300); // BM : 300ms smooth transition
+            mAngleAnimator = ValueAnimator.ofFloat(currentAngle, optimizedTargetAngle);
+            mAngleAnimator.setDuration(300);
             mAngleAnimator.setInterpolator(new android.view.animation.DecelerateInterpolator());
             mAngleAnimator.addUpdateListener(animation -> {
-                mAngle = (float) animation.getAnimatedValue();
+                mDisplayedAngle = (float) animation.getAnimatedValue();
+                invalidate();
             });
             mAngleAnimator.start();
         } else {
-            mAngle = targetAngle;
+            mDisplayedAngle = targetAngle;
         }
+
+        // 2. Distance Animation (New logic)
+        if (Math.abs(newDistCm - mDisplayedDistCm) > 1.0f) { // Only animate if change > 1cm
+            if (mDistAnimator != null && mDistAnimator.isRunning()) {
+                mDistAnimator.cancel();
+            }
+            mDistAnimator = ValueAnimator.ofFloat(mDisplayedDistCm, newDistCm);
+            mDistAnimator.setDuration(300);
+            mDistAnimator.setInterpolator(new android.view.animation.DecelerateInterpolator());
+            mDistAnimator.addUpdateListener(animation -> {
+                mDisplayedDistCm = (float) animation.getAnimatedValue();
+                invalidate();
+            });
+            mDistAnimator.start();
+        } else {
+            mDisplayedDistCm = newDistCm;
+            invalidate();
+        }
+        
+        // Update raw target values
+        mTargetAngle = targetAngle;
+        mTargetDistCm = newDistCm;
     }
 
     @Override
@@ -205,13 +241,6 @@ public class RadarView extends View {
         }
 
         // 3. Draw Scan Effect
-        // We want the scan to rotate around (cx, cy)
-        // But SweepGradient is 360 degrees. We need to clip or just draw.
-        // For a radar looking "up", usually it scans +/- 90 degrees or full 360.
-        // Let's do a full 360 scan simulation masked by a large circle or just draw it.
-        // To make it look like a sector scan (since we only care about forward), 
-        // we can just rotate the canvas.
-        
         canvas.save();
         canvas.rotate(mScanAngle, cx, cy);
         canvas.drawCircle(cx, cy, mMaxDistCm * scale, mScanPaint);
@@ -229,11 +258,11 @@ public class RadarView extends View {
         canvas.drawCircle(bx, cy, 6f, mAnchorPaint);
         canvas.drawText("B", bx - 10, cy + 30, mTextPaint);
 
-        // 5. Draw Target
+        // 5. Draw Target (Use Animated Values)
         if (mHasTarget) {
-            double rad = Math.toRadians(mAngle);
-            float tx = cx + (float) (mDistanceCm * Math.sin(rad) * scale);
-            float ty = cy - (float) (mDistanceCm * Math.cos(rad) * scale);
+            double rad = Math.toRadians(mDisplayedAngle);
+            float tx = cx + (float) (mDisplayedDistCm * Math.sin(rad) * scale);
+            float ty = cy - (float) (mDisplayedDistCm * Math.cos(rad) * scale);
 
             // Draw line from origin to target
             canvas.drawLine(cx, cy, tx, ty, mTargetLinePaint);
@@ -247,7 +276,12 @@ public class RadarView extends View {
             mTargetPaint.setAlpha(255);
 
             // Draw info text near target
-            String info = String.format("θ: %.1f°  D: %.1fcm", mAngle, mDistanceCm);
+            // Normalize angle to -180 to 180 for display
+            float displayAngle = mDisplayedAngle;
+            while (displayAngle > 180) displayAngle -= 360;
+            while (displayAngle < -180) displayAngle += 360;
+            
+            String info = String.format("θ: %.1f°  D: %.1fcm", displayAngle, mDisplayedDistCm);
             float textX = tx + 30;
             float textY = ty;
             

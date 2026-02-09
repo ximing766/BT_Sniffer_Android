@@ -134,28 +134,50 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         if (mDevices.length == 0) {
             mDevices = new String[]{"NO_DEVICE"};
         }
+        
+        // Default selection logic
         selectedDevice1 = mDevices[0];
         selectedDevice2 = mDevices[0];
+
+        // Try to set defaults: ttyS0 for Port 1, ttyS1 for Port 2
+        for (String device : mDevices) {
+            if (device.contains("ttyS0")) {
+                selectedDevice1 = device;
+            } else if (device.contains("ttyS1")) {
+                selectedDevice2 = device;
+            }
+        }
     }
     
     private void setupSpinners() {
         // 串口 1 设备
-        setupSpinner(binding.spinnerDevice1, mDevices, position -> {
+        setupSpinner(binding.spinnerDevice1, mDevices, selectedDevice1, position -> {
             selectedDevice1 = mDevices[position];
             if (isPort1Opened) closeSerialPort1();
         });
 
         // 串口 2 设备
-        setupSpinner(binding.spinnerDevice2, mDevices, position -> {
+        setupSpinner(binding.spinnerDevice2, mDevices, selectedDevice2, position -> {
             selectedDevice2 = mDevices[position];
             if (isPort2Opened) closeSerialPort2();
         });
     }
     
-    private void setupSpinner(Spinner spinner, String[] data, OnSpinnerItemSelectedListener listener) {
+    private void setupSpinner(Spinner spinner, String[] data, String defaultSelection, OnSpinnerItemSelectedListener listener) {
         ArrayAdapter<String> adapter = new ArrayAdapter<>(this, R.layout.spinner_default_item, data);
         adapter.setDropDownViewResource(R.layout.spinner_item);
         spinner.setAdapter(adapter);
+        
+        // Set default selection
+        if (defaultSelection != null) {
+            for (int i = 0; i < data.length; i++) {
+                if (data[i].equals(defaultSelection)) {
+                    spinner.setSelection(i);
+                    break;
+                }
+            }
+        }
+
         spinner.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
             public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {

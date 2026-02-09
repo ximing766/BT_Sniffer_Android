@@ -41,6 +41,13 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
         if (index >= 0) {
             BleDevice existing = mDevices.get(index);
             // Update fields
+            
+            // BM: Fix for name overwriting
+            // Only update name if new name is NOT "Unknown", or if existing name is "Unknown"
+            if (!"Unknown".equals(device.name)) {
+                existing.name = device.name;
+            }
+            
             existing.rssiA = device.rssiA != -100 ? device.rssiA : existing.rssiA;
             existing.rssiB = device.rssiB != -100 ? device.rssiB : existing.rssiB;
             
@@ -86,7 +93,14 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
         Collections.sort(mDevices, new Comparator<BleDevice>() {
             @Override
             public int compare(BleDevice d1, BleDevice d2) {
-                // Sort by max RSSI descending
+                // 1. Priority: Selected device always on top
+                boolean isSelected1 = d1.mac.equals(mSelectedMac);
+                boolean isSelected2 = d2.mac.equals(mSelectedMac);
+                
+                if (isSelected1 && !isSelected2) return -1; // d1 first
+                if (!isSelected1 && isSelected2) return 1;  // d2 first
+
+                // 2. Priority: Max RSSI descending
                 int maxRssi1 = Math.max(d1.rssiA, d1.rssiB);
                 int maxRssi2 = Math.max(d2.rssiA, d2.rssiB);
                 return Integer.compare(maxRssi2, maxRssi1);
@@ -96,6 +110,7 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
 
     public void setSelectedMac(String mac) {
         mSelectedMac = mac;
+        sortDevices(); // Re-sort when selection changes
         notifyDataSetChanged();
     }
 

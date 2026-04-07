@@ -486,6 +486,9 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     @Override
     protected void onDestroy() {
         super.onDestroy();
+        if (mSnifferManager != null) {
+            mSnifferManager.release();
+        }
         closeSerialPort1();
         closeSerialPort2();
     }

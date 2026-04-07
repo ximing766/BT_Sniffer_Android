@@ -45,6 +45,9 @@ public class SerialService extends Service {
     @Override
     public void onDestroy() {
         super.onDestroy();
+        // BM: Ensure buzzer is OFF when service is destroyed (app closing)
+        BuzzerUtil.setBuzzer(false);
+        
         if (mWakeLock != null && mWakeLock.isHeld()) {
             mWakeLock.release();
         }

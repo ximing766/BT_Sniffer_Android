@@ -36,57 +36,84 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
         notifyDataSetChanged();
     }
 
-    public void updateDevice(BleDevice device) {
-        int index = mDevices.indexOf(device);
-        if (index >= 0) {
-            BleDevice existing = mDevices.get(index);
-            // Update fields
-            
-            // BM: Fix for name overwriting
-            // Only update name if new name is NOT "Unknown", or if existing name is "Unknown"
-            if (!"Unknown".equals(device.name)) {
-                existing.name = device.name;
-            }
-            
-            existing.rssiA = device.rssiA != -100 ? device.rssiA : existing.rssiA;
-            existing.rssiB = device.rssiB != -100 ? device.rssiB : existing.rssiB;
-            
-            if (device.deviceId != null) {
-                existing.deviceId = device.deviceId;
-            }
-
-            // Update distA / distB
-            if (device.distA >= 0) existing.distA = device.distA;
-            if (device.distB >= 0) existing.distB = device.distB;
-            
-            // Recalculate Average
-            if (existing.distA >= 0 && existing.distB >= 0) {
-                existing.distance = (existing.distA + existing.distB) / 2.0f;
-            } else if (existing.distA >= 0) {
-                existing.distance = existing.distA;
-            } else if (existing.distB >= 0) {
-                existing.distance = existing.distB;
-            }
-            
-            existing.lastUpdate = device.lastUpdate;
-        } else {
-            // New device
-            // Ensure distance is calculated
-             if (device.distA >= 0 && device.distB >= 0) {
-                device.distance = (device.distA + device.distB) / 2.0f;
-            } else if (device.distA >= 0) {
-                device.distance = device.distA;
-            } else if (device.distB >= 0) {
-                device.distance = device.distB;
-            } else {
-                device.distance = 0;
-            }
-            
-            mDevices.add(device);
-        }
+    /**
+     * Remove devices that haven't been updated for a while.
+     * @param timeoutMs The timeout threshold in milliseconds
+     * @return True if any device was removed, false otherwise
+     */
+    public boolean removeTimedOutDevices(long timeoutMs) {
+        long now = System.currentTimeMillis();
+        boolean removed = false;
+        List<BleDevice> toRemove = new ArrayList<>();
         
-        sortDevices();
-        notifyDataSetChanged();
+        synchronized (mDevices) {
+            for (BleDevice device : mDevices) {
+                if (now - device.lastUpdate > timeoutMs) {
+                    toRemove.add(device);
+                    removed = true;
+                }
+            }
+            if (removed) {
+                mDevices.removeAll(toRemove);
+                notifyDataSetChanged();
+            }
+        }
+        return removed;
+    }
+
+    public void updateDevice(BleDevice device) {
+        synchronized (mDevices) {
+            int index = mDevices.indexOf(device);
+            if (index >= 0) {
+                BleDevice existing = mDevices.get(index);
+                // Update fields
+                
+                // BM: Fix for name overwriting
+                // Only update name if new name is NOT "Unknown", or if existing name is "Unknown"
+                if (!"Unknown".equals(device.name)) {
+                    existing.name = device.name;
+                }
+                
+                existing.rssiA = device.rssiA != -100 ? device.rssiA : existing.rssiA;
+                existing.rssiB = device.rssiB != -100 ? device.rssiB : existing.rssiB;
+                
+                if (device.deviceId != null) {
+                    existing.deviceId = device.deviceId;
+                }
+
+                // Update distA / distB
+                if (device.distA >= 0) existing.distA = device.distA;
+                if (device.distB >= 0) existing.distB = device.distB;
+                
+                // Recalculate Average
+                if (existing.distA >= 0 && existing.distB >= 0) {
+                    existing.distance = (existing.distA + existing.distB) / 2.0f;
+                } else if (existing.distA >= 0) {
+                    existing.distance = existing.distA;
+                } else if (existing.distB >= 0) {
+                    existing.distance = existing.distB;
+                }
+                
+                existing.lastUpdate = device.lastUpdate;
+            } else {
+                // New device
+                // Ensure distance is calculated
+                if (device.distA >= 0 && device.distB >= 0) {
+                    device.distance = (device.distA + device.distB) / 2.0f;
+                } else if (device.distA >= 0) {
+                    device.distance = device.distA;
+                } else if (device.distB >= 0) {
+                    device.distance = device.distB;
+                } else {
+                    device.distance = 0;
+                }
+                
+                mDevices.add(device);
+            }
+            
+            sortDevices();
+            notifyDataSetChanged();
+        }
     }
 
     private void sortDevices() {
@@ -109,9 +136,17 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
     }
 
     public void setSelectedMac(String mac) {
+        if (mSelectedMac.equals(mac)) return; // No change
         mSelectedMac = mac;
         sortDevices(); // Re-sort when selection changes
         notifyDataSetChanged();
+    }
+
+    @Override
+    public long getItemId(int position) {
+        // 使用 MAC 地址的哈希码作为唯一 ID
+        // 这需要 setHasStableIds(true)
+        return mDevices.get(position).hashCode();
     }
 
     @NonNull

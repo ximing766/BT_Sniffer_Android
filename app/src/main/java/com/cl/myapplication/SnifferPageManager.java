@@ -26,7 +26,7 @@ public class SnifferPageManager {
     private SnifferDeviceAdapter mAdapter;
     private BleDevice mSelectedDevice;
 
-    private TextView tvTargetName, tvTargetInfo;
+    private TextView tvTargetName, tvTargetMac, tvTargetRssiA, tvTargetRssiB;
     private RadarView mRadarView;
 
     private Handler mBuzzerHandler = new Handler(Looper.getMainLooper());
@@ -34,6 +34,32 @@ public class SnifferPageManager {
     private static final int STATE_OFF = 0;
     private static final int STATE_ON = 1;
     private static final int STATE_INTERMITTENT = 2;
+
+    private static final long DEVICE_TIMEOUT_MS = 8000; // BM 10 seconds timeout
+
+    private final Runnable mTimeoutCheckRunnable = new Runnable() {
+        @Override
+        public void run() {
+            if (mAdapter != null) {
+                boolean anyRemoved = mAdapter.removeTimedOutDevices(DEVICE_TIMEOUT_MS);
+                if (anyRemoved) {
+                    // Check if current selected device was removed
+                    checkSelectedDeviceStatus();
+                }
+            }
+            mBuzzerHandler.postDelayed(this, 2000); // Check every 2 seconds
+        }
+    };
+
+    private void checkSelectedDeviceStatus() {
+        if (mSelectedDevice != null) {
+            long now = System.currentTimeMillis();
+            if (now - mSelectedDevice.lastUpdate > DEVICE_TIMEOUT_MS) {
+                // Device is offline
+                updateTargetView();
+            }
+        }
+    }
 
     private Runnable mIntermittentRunnable = new Runnable() {
         @Override
@@ -87,10 +113,19 @@ public class SnifferPageManager {
         RecyclerView rvDevices = mRootView.findViewById(R.id.rv_devices);
         rvDevices.setLayoutManager(new LinearLayoutManager(mActivity));
         mAdapter = new SnifferDeviceAdapter();
+        mAdapter.setHasStableIds(true); // 开启 Stable IDs 优化点击和动画
         rvDevices.setAdapter(mAdapter);
+        
+        // 关闭默认动画以减少闪烁
+        RecyclerView.ItemAnimator animator = rvDevices.getItemAnimator();
+        if (animator instanceof androidx.recyclerview.widget.SimpleItemAnimator) {
+            ((androidx.recyclerview.widget.SimpleItemAnimator) animator).setSupportsChangeAnimations(false);
+        }
 
         tvTargetName = mRootView.findViewById(R.id.tv_target_name);
-        tvTargetInfo = mRootView.findViewById(R.id.tv_target_info);
+        tvTargetMac = mRootView.findViewById(R.id.tv_target_mac);
+        tvTargetRssiA = mRootView.findViewById(R.id.tv_target_rssi_a);
+        tvTargetRssiB = mRootView.findViewById(R.id.tv_target_rssi_b);
         mRadarView = mRootView.findViewById(R.id.radar_view);
 
         mAdapter.setOnDeviceClickListener(device -> {
@@ -98,6 +133,9 @@ public class SnifferPageManager {
             mAdapter.setSelectedMac(device.mac);
             updateTargetView();
         });
+
+        // Start timeout check
+        mBuzzerHandler.postDelayed(mTimeoutCheckRunnable, 5000);
     }
 
     public void onSerialData(int portIndex, String data) {
@@ -209,10 +247,21 @@ public class SnifferPageManager {
     private void updateTargetView() {
         if (mSelectedDevice == null) return;
 
-        tvTargetName.setText(mSelectedDevice.name + "\n" + mSelectedDevice.mac);
-        tvTargetInfo.setText(String.format("RSSI A: %d | RSSI B: %d", 
-                mSelectedDevice.rssiA, mSelectedDevice.rssiB));
-        
+        long now = System.currentTimeMillis();
+        boolean isOffline = (now - mSelectedDevice.lastUpdate) > DEVICE_TIMEOUT_MS;
+
+        if (isOffline) {
+            tvTargetName.setText(mSelectedDevice.name + " [Disconnected]");
+            tvTargetMac.setText(mSelectedDevice.mac);
+            tvTargetRssiA.setText("RSSI A: --");
+            tvTargetRssiB.setText("RSSI B: --");
+            setBuzzerState(STATE_OFF);
+            return;
+        }
+
+        tvTargetName.setText(mSelectedDevice.name);
+        tvTargetMac.setText(mSelectedDevice.mac);
+
         // BM:Buzzer Control
         SharedPreferences prefs = mActivity.getSharedPreferences("AppConfig", Context.MODE_PRIVATE);
         boolean isBuzzerEnabled = prefs.getBoolean("pref_buzzer_enabled", true);
@@ -233,6 +282,27 @@ public class SnifferPageManager {
         // Only calculate if BOTH RSSI values have been updated in this cycle
         if (mSelectedDevice.rssiA != -100 && mSelectedDevice.rssiB != -100 
                 && mSelectedDevice.hasNewRssiA && mSelectedDevice.hasNewRssiB) {
+            
+            // BM: RSSI Jump Detection (Difference > 15dB)
+            // If the difference between Port A and Port B is too large, it's likely an error.
+            // We'll skip the update and restore the last valid values.
+            if (Math.abs(mSelectedDevice.rssiA - mSelectedDevice.rssiB) > 20) {
+                if (mSelectedDevice.lastValidRssiA != -100) {
+                    mSelectedDevice.rssiA = mSelectedDevice.lastValidRssiA;
+                    mSelectedDevice.rssiB = mSelectedDevice.lastValidRssiB;
+                }
+                mSelectedDevice.hasNewRssiA = false;
+                mSelectedDevice.hasNewRssiB = false;
+                
+                // Show info with restored values
+                tvTargetRssiA.setText(String.format("RSSI A: %d", mSelectedDevice.rssiA));
+                tvTargetRssiB.setText(String.format("RSSI B: %d (Skip)", mSelectedDevice.rssiB));
+                return;
+            }
+
+            // Normal update: save as last valid
+            mSelectedDevice.lastValidRssiA = mSelectedDevice.rssiA;
+            mSelectedDevice.lastValidRssiB = mSelectedDevice.rssiB;
             
             float distCm = mSelectedDevice.distance * 100.0f;
             float angle = RssiDirNative.getInstance().estimateAngle(
@@ -272,5 +342,18 @@ public class SnifferPageManager {
             mSelectedDevice.hasNewRssiA = false;
             mSelectedDevice.hasNewRssiB = false;
         }
+
+        // Show info after validation/restoration
+        tvTargetRssiA.setText(String.format("RSSI A: %d", mSelectedDevice.rssiA));
+        tvTargetRssiB.setText(String.format("RSSI B: %d", mSelectedDevice.rssiB));
+    }
+
+    /**
+     * Release resources and turn off buzzer.
+     */
+    public void release() {
+        mBuzzerHandler.removeCallbacksAndMessages(null);
+        setBuzzerState(STATE_OFF);
+        BuzzerUtil.setBuzzer(false);
     }
 }

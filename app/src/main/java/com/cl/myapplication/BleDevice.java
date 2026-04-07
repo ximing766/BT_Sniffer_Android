@@ -6,6 +6,8 @@ public class BleDevice {
     public String deviceId; // New Field for Device ID
     public int rssiA = -100; // Port 1
     public int rssiB = -100; // Port 2
+    public int lastValidRssiA = -100; // Last normal RSSI
+    public int lastValidRssiB = -100; // Last normal RSSI
     public float distA = -1; // Port 1 Distance
     public float distB = -1; // Port 2 Distance
     public float distance = 0; // Average Distance

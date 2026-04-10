@@ -61,6 +61,60 @@
                         android:thumbTint="@color/colorPrimary"
                         android:trackTint="#A0A0A0" />
                 </LinearLayout>
+
+                <!-- GATT Switch (0x06) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Enable GATT"
+                        android:textColor="@color/black"
+                        android:textSize="28sp" />
+
+                    <Switch
+                        android:id="@+id/switch_gatt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:scaleX="1.8"
+                        android:scaleY="1.8"
+                        android:layout_marginRight="15dp"
+                        android:thumbTint="@color/colorPrimary"
+                        android:trackTint="#A0A0A0" />
+                </LinearLayout>
+
+                <!-- Filter Lower Switch (0x07) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Filter Lower"
+                        android:textColor="@color/black"
+                        android:textSize="28sp" />
+
+                    <Switch
+                        android:id="@+id/switch_filter_lower"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:scaleX="1.8"
+                        android:scaleY="1.8"
+                        android:layout_marginRight="15dp"
+                        android:thumbTint="@color/colorPrimary"
+                        android:trackTint="#A0A0A0" />
+                </LinearLayout>
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 

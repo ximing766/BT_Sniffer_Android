@@ -45,6 +45,7 @@ public class RssiDirNative {
      * @param type Command type (e.g., 0x01 for start scan)
      * (start/stop/clear/reboot/ota/version)
      *  0x01,0x02,0x04,0x05,0x10,0x20
+     *  0x06 (GATT), 0x07 (Filter Lower) use uartSendCmdWithData
      * @return Bytes written on success (>0), < 0 on error
      */
     public native int uartSendCmd(String ttyPath, int baud, int type);

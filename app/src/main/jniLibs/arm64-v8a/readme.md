@@ -84,6 +84,20 @@ app/src/main/
     *   `0x32` (Hex) = 50 (Dec) -> 表示 1米处 RSSI 为 -50 dBm。
     *   `0x1E` (Hex) = 30 (Dec) -> 表示环境因子 N = 3.0。
 
+#### 5.2.3 GATT 连接控制 (GATT)
+*   **指令码**: `0x06`
+*   **数据格式**: 1 Byte `[STATUS]`
+    1.  **Byte 0**: `0` 表示关闭，`1` 表示开启。
+*   **说明**: 开启或关闭 Apple GATT 连接。
+*   **示例**: `data = [0x01]` 表示开启 GATT。
+
+#### 5.2.4 Lower 过滤控制 (Filter Lower)
+*   **指令码**: `0x07`
+*   **数据格式**: 1 Byte `[STATUS]`
+    1.  **Byte 0**: `0` 表示关闭，`1` 表示开启。
+*   **说明**: 开启或关闭 Lower Filter 功能。
+*   **示例**: `data = [0x01]` 表示开启 Lower Filter。
+
 ### 5.3.3 串口接口
 **提供了两类串口接口**：
 1. **基于路径的接口**：`uart_send_cmd`、`uart_send_cmd_with_data`

@@ -33,6 +33,8 @@ public class SettingPageManager {
 
     private Spinner spinnerTargetPort;
     private Switch switchBuzzer;
+    private Switch switchGatt;
+    private Switch switchFilterLower;
     private String selectedPortPath = "";
     private String[] mDevices;
 
@@ -73,6 +75,24 @@ public class SettingPageManager {
         switchBuzzer.setChecked(isBuzzerEnabled);
         switchBuzzer.setOnCheckedChangeListener((buttonView, isChecked) -> {
             prefs.edit().putBoolean("pref_buzzer_enabled", isChecked).apply();
+        });
+
+        // GATT Control (0x06)
+        switchGatt = mRootView.findViewById(R.id.switch_gatt);
+        boolean isGattEnabled = prefs.getBoolean("pref_gatt_enabled", true);
+        switchGatt.setChecked(isGattEnabled);
+        switchGatt.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            prefs.edit().putBoolean("pref_gatt_enabled", isChecked).apply();
+            sendCmd(0x06, new byte[]{(byte) (isChecked ? 1 : 0)});
+        });
+
+        // Filter Lower Control (0x07)
+        switchFilterLower = mRootView.findViewById(R.id.switch_filter_lower);
+        boolean isFilterLowerEnabled = prefs.getBoolean("pref_filter_lower_enabled", true);
+        switchFilterLower.setChecked(isFilterLowerEnabled);
+        switchFilterLower.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            prefs.edit().putBoolean("pref_filter_lower_enabled", isChecked).apply();
+            sendCmd(0x07, new byte[]{(byte) (isChecked ? 1 : 0)});
         });
 
         // General Commands

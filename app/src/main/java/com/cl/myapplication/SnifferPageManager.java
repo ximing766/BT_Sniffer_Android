@@ -283,10 +283,11 @@ public class SnifferPageManager {
         if (mSelectedDevice.rssiA != -100 && mSelectedDevice.rssiB != -100 
                 && mSelectedDevice.hasNewRssiA && mSelectedDevice.hasNewRssiB) {
             
-            // BM: RSSI Jump Detection (Difference > 15dB)
-            // If the difference between Port A and Port B is too large, it's likely an error.
-            // We'll skip the update and restore the last valid values.
-            if (Math.abs(mSelectedDevice.rssiA - mSelectedDevice.rssiB) > 20) {
+            // BM: RSSI Jump Detection (Difference > 25dB)
+            if (Math.abs(mSelectedDevice.rssiA - mSelectedDevice.rssiB) > 25) {
+                // Log to CSV
+                CsvLogger.logRssi(mSelectedDevice.rssiA, mSelectedDevice.rssiB, true);
+
                 if (mSelectedDevice.lastValidRssiA != -100) {
                     mSelectedDevice.rssiA = mSelectedDevice.lastValidRssiA;
                     mSelectedDevice.rssiB = mSelectedDevice.lastValidRssiB;
@@ -301,6 +302,7 @@ public class SnifferPageManager {
             }
 
             // Normal update: save as last valid
+            CsvLogger.logRssi(mSelectedDevice.rssiA, mSelectedDevice.rssiB, false);
             mSelectedDevice.lastValidRssiA = mSelectedDevice.rssiA;
             mSelectedDevice.lastValidRssiB = mSelectedDevice.rssiB;
             

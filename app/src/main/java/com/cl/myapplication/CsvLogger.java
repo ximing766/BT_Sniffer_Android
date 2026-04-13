@@ -12,6 +12,23 @@ public class CsvLogger {
     private static final String FILE_NAME = "rssi_log.csv";
     private static final Object LOCK = new Object();
 
+    /**
+     * Resets the log file by deleting it if it exists.
+     */
+    public static void resetLog() {
+        synchronized (LOCK) {
+            File file = new File(DIR_PATH, FILE_NAME);
+            if (file.exists()) {
+                boolean deleted = file.delete();
+                if (deleted) {
+                    Log.i(TAG, "Previous log file cleared.");
+                } else {
+                    Log.e(TAG, "Failed to clear previous log file.");
+                }
+            }
+        }
+    }
+
     public static void logRssi(int rssiA, int rssiB, boolean isSkipped) {
         new Thread(() -> {
             synchronized (LOCK) {

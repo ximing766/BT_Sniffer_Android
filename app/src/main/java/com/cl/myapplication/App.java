@@ -17,6 +17,9 @@ public class App extends Application {
         super.onCreate();
         ToastUtils.init(this);
         
+        // Reset RSSI log on app start
+        CsvLogger.resetLog();
+        
         // Grant permissions for serial ports
         new Thread(this::grantSerialPortPermissions).start();
 

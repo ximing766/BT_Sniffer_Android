@@ -79,10 +79,10 @@ public class SettingPageManager {
 
         // GATT Control (0x06)
         switchGatt = mRootView.findViewById(R.id.switch_gatt);
-        boolean isGattEnabled = prefs.getBoolean("pref_gatt_enabled", true);
+        boolean isGattEnabled = prefs.getBoolean("pref_gatt_enabled_v2", true);
         switchGatt.setChecked(isGattEnabled);
         switchGatt.setOnCheckedChangeListener((buttonView, isChecked) -> {
-            prefs.edit().putBoolean("pref_gatt_enabled", isChecked).apply();
+            prefs.edit().putBoolean("pref_gatt_enabled_v2", isChecked).apply();
             sendCmd(0x06, new byte[]{(byte) (isChecked ? 1 : 0)});
         });
 

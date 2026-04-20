@@ -15,6 +15,16 @@ public class BleDevice {
     public float angle = 0;
     public float lastAngle = 0; // Cache for hysteresis filter
 
+    // FPS tracking for Port A
+    public int frameCountA = 0;
+    public long lastFpsTimeA = 0;
+    public int currentFpsA = 0;
+
+    // FPS tracking for Port B
+    public int frameCountB = 0;
+    public long lastFpsTimeB = 0;
+    public int currentFpsB = 0;
+
     // Flags for synchronized angle calculation
     public boolean hasNewRssiA = false;
     public boolean hasNewRssiB = false;

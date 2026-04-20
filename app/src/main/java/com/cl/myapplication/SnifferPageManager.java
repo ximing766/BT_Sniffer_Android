@@ -26,7 +26,7 @@ public class SnifferPageManager {
     private SnifferDeviceAdapter mAdapter;
     private BleDevice mSelectedDevice;
 
-    private TextView tvTargetName, tvTargetMac, tvTargetRssiA, tvTargetRssiB;
+    private TextView tvTargetName, tvTargetMac, tvTargetRssiA, tvTargetRssiB, tvTargetFpsA, tvTargetFpsB;
     private RadarView mRadarView;
 
     private Handler mBuzzerHandler = new Handler(Looper.getMainLooper());
@@ -35,7 +35,7 @@ public class SnifferPageManager {
     private static final int STATE_ON = 1;
     private static final int STATE_INTERMITTENT = 2;
 
-    private static final long DEVICE_TIMEOUT_MS = 8000; // BM 10 seconds timeout
+    private static final long DEVICE_TIMEOUT_MS = 30000; // BM 30 seconds timeout
 
     private final Runnable mTimeoutCheckRunnable = new Runnable() {
         @Override
@@ -126,6 +126,8 @@ public class SnifferPageManager {
         tvTargetMac = mRootView.findViewById(R.id.tv_target_mac);
         tvTargetRssiA = mRootView.findViewById(R.id.tv_target_rssi_a);
         tvTargetRssiB = mRootView.findViewById(R.id.tv_target_rssi_b);
+        tvTargetFpsA = mRootView.findViewById(R.id.tv_target_fps_a);
+        tvTargetFpsB = mRootView.findViewById(R.id.tv_target_fps_b);
         mRadarView = mRootView.findViewById(R.id.radar_view);
 
         mAdapter.setOnDeviceClickListener(device -> {
@@ -255,12 +257,36 @@ public class SnifferPageManager {
             tvTargetMac.setText(mSelectedDevice.mac);
             tvTargetRssiA.setText("RSSI A: --");
             tvTargetRssiB.setText("RSSI B: --");
+            tvTargetFpsA.setText("FPS A: 0");
+            tvTargetFpsB.setText("FPS B: 0");
             setBuzzerState(STATE_OFF);
             return;
         }
 
         tvTargetName.setText(mSelectedDevice.name);
         tvTargetMac.setText(mSelectedDevice.mac);
+
+        // Calculate and update FPS A
+        if (mSelectedDevice.hasNewRssiA) {
+            mSelectedDevice.frameCountA++;
+        }
+        if (now - mSelectedDevice.lastFpsTimeA >= 1000) {
+            mSelectedDevice.currentFpsA = mSelectedDevice.frameCountA;
+            mSelectedDevice.frameCountA = 0;
+            mSelectedDevice.lastFpsTimeA = now;
+        }
+        tvTargetFpsA.setText(String.format("FPS A: %d", mSelectedDevice.currentFpsA));
+
+        // Calculate and update FPS B
+        if (mSelectedDevice.hasNewRssiB) {
+            mSelectedDevice.frameCountB++;
+        }
+        if (now - mSelectedDevice.lastFpsTimeB >= 1000) {
+            mSelectedDevice.currentFpsB = mSelectedDevice.frameCountB;
+            mSelectedDevice.frameCountB = 0;
+            mSelectedDevice.lastFpsTimeB = now;
+        }
+        tvTargetFpsB.setText(String.format("FPS B: %d", mSelectedDevice.currentFpsB));
 
         // BM:Buzzer Control
         SharedPreferences prefs = mActivity.getSharedPreferences("AppConfig", Context.MODE_PRIVATE);
@@ -345,9 +371,19 @@ public class SnifferPageManager {
             mSelectedDevice.hasNewRssiB = false;
         }
 
-        // Show info after validation/restoration
-        tvTargetRssiA.setText(String.format("RSSI A: %d", mSelectedDevice.rssiA));
-        tvTargetRssiB.setText(String.format("RSSI B: %d", mSelectedDevice.rssiB));
+        // Show info after validation/restoration/skip
+        String rssiAText = String.format("RSSI A: %d", mSelectedDevice.rssiA);
+        String rssiBText = String.format("RSSI B: %d", mSelectedDevice.rssiB);
+        
+        // Add "Single" indicator if only one side was updated
+        if (mSelectedDevice.hasNewRssiA && !mSelectedDevice.hasNewRssiB) {
+            rssiAText += " (Single)";
+        } else if (!mSelectedDevice.hasNewRssiA && mSelectedDevice.hasNewRssiB) {
+            rssiBText += " (Single)";
+        }
+
+        tvTargetRssiA.setText(rssiAText);
+        tvTargetRssiB.setText(rssiBText);
     }
 
     /**

@@ -240,7 +240,7 @@ public class SimpleSerialPortManager {
         serialPortManager.setOnSerialPortDataListener(new OnSerialPortDataListener() {
             @Override
             public void onDataReceived(byte[] data, SerialPortEnum serialPortEnum) {
-                SerialPortLogUtil.printData(TAG, "接收数据", data);
+                // SerialPortLogUtil.printData(TAG, "接收数据", data);
                 handler.post(() -> {
                     if (dataCallback != null) {
                         dataCallback.onDataReceived(data);

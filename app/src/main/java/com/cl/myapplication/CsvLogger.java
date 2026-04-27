@@ -5,32 +5,39 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.PrintWriter;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
 public class CsvLogger {
     private static final String TAG = "CsvLogger";
     private static final String DIR_PATH = "/data/local/tmp/rssi";    
     private static final String FILE_NAME = "rssi_log.csv";
     private static final Object LOCK = new Object();
+    
+    // Use a single thread executor to avoid creating too many threads
+    private static final ExecutorService EXECUTOR = Executors.newSingleThreadExecutor();
 
     /**
      * Resets the log file by deleting it if it exists.
      */
     public static void resetLog() {
-        synchronized (LOCK) {
-            File file = new File(DIR_PATH, FILE_NAME);
-            if (file.exists()) {
-                boolean deleted = file.delete();
-                if (deleted) {
-                    Log.i(TAG, "Previous log file cleared.");
-                } else {
-                    Log.e(TAG, "Failed to clear previous log file.");
+        EXECUTOR.execute(() -> {
+            synchronized (LOCK) {
+                File file = new File(DIR_PATH, FILE_NAME);
+                if (file.exists()) {
+                    boolean deleted = file.delete();
+                    if (deleted) {
+                        Log.i(TAG, "Previous log file cleared.");
+                    } else {
+                        Log.e(TAG, "Failed to clear previous log file.");
+                    }
                 }
             }
-        }
+        });
     }
 
     public static void logRssi(int rssiA, int rssiB, boolean isSkipped) {
-        new Thread(() -> {
+        EXECUTOR.execute(() -> {
             synchronized (LOCK) {
                 File dir = new File(DIR_PATH);
                 if (!dir.exists()) {
@@ -57,6 +64,6 @@ public class CsvLogger {
                     Log.e(TAG, "Error writing to CSV: " + e.getMessage());
                 }
             }
-        }).start();
+        });
     }
 }

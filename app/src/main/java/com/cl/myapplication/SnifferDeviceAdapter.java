@@ -61,9 +61,15 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
         return removed;
     }
 
+    private long lastSortTime = 0;
+    private long lastNotifyTime = 0;
+    private static final long SORT_INTERVAL = 15000; // 15s
+    private static final long NOTIFY_INTERVAL = 500; // 500ms for value updates
+
     public void updateDevice(BleDevice device) {
         synchronized (mDevices) {
             int index = mDevices.indexOf(device);
+            boolean isNew = false;
             if (index >= 0) {
                 BleDevice existing = mDevices.get(index);
                 // Update fields
@@ -109,10 +115,20 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
                 }
                 
                 mDevices.add(device);
+                isNew = true;
             }
             
-            sortDevices();
-            notifyDataSetChanged();
+            long now = System.currentTimeMillis();
+            if (isNew || now - lastSortTime >= SORT_INTERVAL) {
+                sortDevices();
+                notifyDataSetChanged();
+                lastSortTime = now;
+                lastNotifyTime = now;
+            } else if (now - lastNotifyTime >= NOTIFY_INTERVAL) {
+                // Update values (RSSI/Dist) without reordering
+                notifyDataSetChanged();
+                lastNotifyTime = now;
+            }
         }
     }
 
@@ -136,6 +152,7 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
     }
 
     public void setSelectedMac(String mac) {
+        if (mac == null) mac = "";
         if (mSelectedMac.equals(mac)) return; // No change
         mSelectedMac = mac;
         sortDevices(); // Re-sort when selection changes

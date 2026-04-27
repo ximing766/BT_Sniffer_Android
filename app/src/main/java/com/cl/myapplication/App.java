@@ -25,7 +25,7 @@ public class App extends Application {
 
         new SimpleSerialPortManager.QuickConfig()
                 .setIntervalSleep(50)                    // 读取间隔50ms
-                .setEnableLog(true)                      // 启用日志
+                .setEnableLog(true)                      // 启用日志 (关键信息仍保留，高频数据Log已在源码中注释)
                 .setLogTag("SerialPortApp")              // 设置日志标签
                 .setDatabits(8)                          // 数据位8
                 .setParity(0)                            // 无校验

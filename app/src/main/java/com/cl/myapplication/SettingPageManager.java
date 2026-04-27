@@ -79,7 +79,7 @@ public class SettingPageManager {
 
         // GATT Control (0x06)
         switchGatt = mRootView.findViewById(R.id.switch_gatt);
-        boolean isGattEnabled = prefs.getBoolean("pref_gatt_enabled_v2", true);
+        boolean isGattEnabled = prefs.getBoolean("pref_gatt_enabled_v2", false);
         switchGatt.setChecked(isGattEnabled);
         switchGatt.setOnCheckedChangeListener((buttonView, isChecked) -> {
             prefs.edit().putBoolean("pref_gatt_enabled_v2", isChecked).apply();
@@ -100,8 +100,11 @@ public class SettingPageManager {
         setupCmdButton(R.id.btn_cmd_stop, 0x02);
         setupCmdButton(R.id.btn_cmd_clear, 0x04);
         setupCmdButton(R.id.btn_cmd_reboot, 0x05);
-        setupCmdButton(R.id.btn_cmd_ota, 0x10);
         setupCmdButton(R.id.btn_cmd_version, 0x20);
+
+        // OTA Button (Special logic)
+        MaterialButton btnOta = mRootView.findViewById(R.id.btn_cmd_ota);
+        btnOta.setOnClickListener(v -> handleOtaCommand());
 
         // Calibration
         seekRssiD0 = mRootView.findViewById(R.id.seek_rssi_d0);
@@ -156,6 +159,60 @@ public class SettingPageManager {
     private void setupCmdButton(int btnId, int cmdType) {
         MaterialButton btn = mRootView.findViewById(btnId);
         btn.setOnClickListener(v -> sendCmd(cmdType, null));
+    }
+
+    private void handleOtaCommand() {
+        if ("NO_DEVICE".equals(selectedPortPath) || TextUtils.isEmpty(selectedPortPath)) {
+            Toast.makeText(mActivity, "请先选择串口", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        if (mHostActivity == null) return;
+
+        boolean isPort1Target = selectedPortPath.equals(mHostActivity.getSelectedDevice1());
+        boolean isPort2Target = selectedPortPath.equals(mHostActivity.getSelectedDevice2());
+
+        // Step 1: Ensure port is opened
+        boolean wasOpenedBefore = false;
+        if (isPort1Target) {
+            wasOpenedBefore = mHostActivity.isPort1Opened();
+            if (!wasOpenedBefore) {
+                mHostActivity.openSerialPort1();
+            }
+        } else if (isPort2Target) {
+            wasOpenedBefore = mHostActivity.isPort2Opened();
+            if (!wasOpenedBefore) {
+                mHostActivity.openSerialPort2();
+            }
+        } else {
+            Toast.makeText(mActivity, "Target Port 不在主页列表内", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        // Delay handling if port was just opened
+        long initialDelay = wasOpenedBefore ? 0 : 500;
+        
+        mRootView.postDelayed(() -> {
+            // Step 2: Send STOP command
+            sendCmd(0x02, null); // STOP
+
+            // Step 3: Wait 500ms then send OTA command
+            mRootView.postDelayed(() -> {
+                sendCmd(0x10, null); // OTA
+
+                // Step 4: Wait 500ms then close port
+                mRootView.postDelayed(() -> {
+                    if (isPort1Target) {
+                        mHostActivity.closeSerialPort1();
+                    } else if (isPort2Target) {
+                        mHostActivity.closeSerialPort2();
+                    }
+                    Toast.makeText(mActivity, "OTA准备完成，串口已关闭", Toast.LENGTH_SHORT).show();
+                }, 500);
+
+            }, 500);
+
+        }, initialDelay);
     }
 
     private void setupCalibration() {

@@ -131,9 +131,27 @@ public class SnifferPageManager {
         mRadarView = mRootView.findViewById(R.id.radar_view);
 
         mAdapter.setOnDeviceClickListener(device -> {
-            mSelectedDevice = device;
-            mAdapter.setSelectedMac(device.mac);
-            updateTargetView();
+            if (mSelectedDevice != null && mSelectedDevice.mac.equals(device.mac)) {
+                // If clicked on already selected device, deselect it
+                mSelectedDevice = null;
+                mAdapter.setSelectedMac(null);
+                // Clear target view UI
+                tvTargetName.setText("Name");
+                tvTargetMac.setText("MAC / ID");
+                tvTargetRssiA.setText("RSSI A: --");
+                tvTargetRssiB.setText("RSSI B: --");
+                tvTargetFpsA.setText("FPS A: 0");
+                tvTargetFpsB.setText("FPS B: 0");
+                if (mRadarView != null) {
+                    mRadarView.updateTarget(0, 0);
+                }
+                setBuzzerState(STATE_OFF);
+            } else {
+                // Select new device
+                mSelectedDevice = device;
+                mAdapter.setSelectedMac(device.mac);
+                updateTargetView();
+            }
         });
 
         // Start timeout check
@@ -246,10 +264,19 @@ public class SnifferPageManager {
         });
     }
 
+    private long lastUiUpdateTime = 0;
+    private static final long UI_UPDATE_INTERVAL_MS = 33; // ~30 FPS
+
     private void updateTargetView() {
         if (mSelectedDevice == null) return;
 
         long now = System.currentTimeMillis();
+        // Throttle UI updates to ~30 FPS to save CPU
+        if (now - lastUiUpdateTime < UI_UPDATE_INTERVAL_MS) {
+            return;
+        }
+        lastUiUpdateTime = now;
+
         boolean isOffline = (now - mSelectedDevice.lastUpdate) > DEVICE_TIMEOUT_MS;
 
         if (isOffline) {

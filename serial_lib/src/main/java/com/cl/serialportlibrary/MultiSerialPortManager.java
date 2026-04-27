@@ -136,7 +136,7 @@ public class MultiSerialPortManager {
         serialPortManager.setOnSerialPortDataListener(new OnSerialPortDataListener() {
             @Override
             public void onDataReceived(byte[] data, SerialPortEnum serialPortEnum) {
-                SerialPortLogUtil.printData(TAG + "_" + serialId, "接收数据", data);
+                // SerialPortLogUtil.printData(TAG + "_" + serialId, "接收数据", data);
                 handler.post(() -> {
                     OnSerialPortDataCallback callback = dataCallbacks.get(serialId);
                     if (callback != null) {

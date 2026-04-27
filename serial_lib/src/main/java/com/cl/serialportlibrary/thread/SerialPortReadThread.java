@@ -42,7 +42,7 @@ public abstract class SerialPortReadThread extends Thread {
                     AbsStickPackageHelper helper = mStickPackageHelpers.get(mSerialPortEnum.ordinal());
                     byte[] buffer = helper.execute(mInputStream);
                     if (buffer != null && buffer.length > 0) {
-                        SerialPortLogUtil.d("SerialPortReadThread", "接收数据，长度: " + buffer.length);
+                        // SerialPortLogUtil.d("SerialPortReadThread", "接收数据，长度: " + buffer.length);
                         onDataReceived(buffer);
                     }
                 } else {
@@ -51,7 +51,7 @@ public abstract class SerialPortReadThread extends Thread {
                         AbsStickPackageHelper helper = mStickPackageHelpers.get(0);
                         byte[] buffer = helper.execute(mInputStream);
                         if (buffer != null && buffer.length > 0) {
-                            SerialPortLogUtil.d("SerialPortReadThread", "接收数据(默认处理器)，长度: " + buffer.length);
+                            // SerialPortLogUtil.d("SerialPortReadThread", "接收数据(默认处理器)，长度: " + buffer.length);
                             onDataReceived(buffer);
                         }
                     } else {

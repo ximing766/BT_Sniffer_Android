@@ -3,6 +3,9 @@ package com.cl.myapplication;
 import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
+import android.os.Handler;   // ✅ 正确
+import android.os.Looper;
+import android.util.Log;     // ✅ 正确（日志打印）
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
@@ -69,6 +72,12 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         
         // Start Foreground Service
         startService(new Intent(this, SerialService.class));
+        
+        // Auto open serial ports
+        new Handler(Looper.getMainLooper()).postDelayed(() -> {
+            if (!isPort1Opened) openSerialPort1();
+            if (!isPort2Opened) openSerialPort2();
+        }, 500); // Small delay to ensure UI and devices are fully initialized
         
         // MYTODO: JNI Test
         int selfTestResult = RssiDirNative.getInstance().selfTest();
@@ -205,7 +214,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         }
     }
     // BM:打开串口
-    private void openSerialPort1() {
+    public void openSerialPort1() {
         if ("NO_DEVICE".equals(selectedDevice1)) {
             appendLog(binding.tvData1, "打开失败：没有可用串口设备");
             return;
@@ -244,7 +253,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
             });
     }
 
-    private void closeSerialPort1() {
+    public void closeSerialPort1() {
         MultiSerialPortManager manager = SimpleSerialPortManager.multi();
         manager.closeSerialPort(PORT_1_ID);
         isPort1Opened = false;
@@ -299,7 +308,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         }
     }
 
-    private void openSerialPort2() {
+    public void openSerialPort2() {
         if ("NO_DEVICE".equals(selectedDevice2)) {
             appendLog(binding.tvData2, "打开失败：没有可用串口设备");
             return;
@@ -338,7 +347,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
             });
     }
 
-    private void closeSerialPort2() {
+    public void closeSerialPort2() {
         MultiSerialPortManager manager = SimpleSerialPortManager.multi();
         manager.closeSerialPort(PORT_2_ID);
         isPort2Opened = false;
@@ -442,15 +451,16 @@ public class MultiSerialPortActivity extends AppCompatActivity {
 
     private void appendLog(TextView textView, String message) {
         String time = timeFormatter.format(new Date());
-        String currentText = textView.getText().toString();
-        String newText = currentText + (currentText.isEmpty() ? "" : "\n") + time + " " + message;
+        String logLine = (textView.length() > 0 ? "\n" : "") + time + " " + message;
         
-        // 限制日志长度
-        if (newText.length() > 5000) {
-            newText = "...[Truncated]\n" + newText.substring(newText.length() - 4000);
+        // Use append instead of setText for better performance
+        textView.append(logLine);
+
+        // Limit length to prevent memory/performance issues
+        if (textView.length() > 10000) {
+            String content = textView.getText().toString();
+            textView.setText("...[Truncated]\n" + content.substring(content.length() - 5000));
         }
-        
-        textView.setText(newText);
 
         // Auto Scroll
         View parent = (View) textView.getParent();

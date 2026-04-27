@@ -19,14 +19,23 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
 
     private final List<BleDevice> mDevices = new ArrayList<>();
     private OnDeviceClickListener mListener;
+    private OnDeviceLongClickListener mLongListener;
     private String mSelectedMac = "";
 
     public interface OnDeviceClickListener {
         void onDeviceClick(BleDevice device);
     }
 
+    public interface OnDeviceLongClickListener {
+        boolean onDeviceLongClick(BleDevice device);
+    }
+
     public void setOnDeviceClickListener(OnDeviceClickListener listener) {
         mListener = listener;
+    }
+
+    public void setOnDeviceLongClickListener(OnDeviceLongClickListener listener) {
+        mLongListener = listener;
     }
 
     public void setDevices(List<BleDevice> devices) {
@@ -190,6 +199,13 @@ public class SnifferDeviceAdapter extends RecyclerView.Adapter<SnifferDeviceAdap
             if (mListener != null) {
                 mListener.onDeviceClick(device);
             }
+        });
+
+        holder.rootLayout.setOnLongClickListener(v -> {
+            if (mLongListener != null) {
+                return mLongListener.onDeviceLongClick(device);
+            }
+            return false;
         });
     }
 

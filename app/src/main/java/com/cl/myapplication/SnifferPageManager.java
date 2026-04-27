@@ -2,6 +2,7 @@ package com.cl.myapplication;
 
 import android.app.Activity;
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.view.View;
 import android.widget.ImageView;
@@ -12,6 +13,8 @@ import android.os.Looper;
 
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
+
+import org.greenrobot.eventbus.EventBus;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -154,6 +157,19 @@ public class SnifferPageManager {
             }
         });
 
+        mAdapter.setOnDeviceLongClickListener(device -> {
+            if (mActivity instanceof MultiSerialPortActivity) {
+                // Update selected device immediately before switching tab
+                mSelectedDevice = device;
+                mAdapter.setSelectedMac(device.mac);
+                updateTargetView();
+                
+                // Switch to RSSI tab (index 2)
+                ((MultiSerialPortActivity) mActivity).switchPage(2);
+            }
+            return true;
+        });
+
         // Start timeout check
         mBuzzerHandler.postDelayed(mTimeoutCheckRunnable, 5000);
     }
@@ -229,6 +245,7 @@ public class SnifferPageManager {
         final float finalDist = dist;
         mActivity.runOnUiThread(() -> {
             mAdapter.updateDevice(temp);
+            EventBus.getDefault().post(new RssiUpdateEvent(mac, temp.rssiA, temp.rssiB, temp.distA, temp.distB));
             if (mSelectedDevice != null && mSelectedDevice.mac.equals(mac)) {
                 // Update selected device instance reference from adapter to keep latest data
                 // But here we just update fields of local mSelectedDevice or fetch from adapter
@@ -416,6 +433,10 @@ public class SnifferPageManager {
     /**
      * Release resources and turn off buzzer.
      */
+    public BleDevice getSelectedDevice() {
+        return mSelectedDevice;
+    }
+
     public void release() {
         mBuzzerHandler.removeCallbacksAndMessages(null);
         setBuzzerState(STATE_OFF);

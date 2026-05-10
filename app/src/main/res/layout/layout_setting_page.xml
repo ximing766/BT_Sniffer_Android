@@ -115,6 +115,33 @@
                         android:thumbTint="@color/colorPrimary"
                         android:trackTint="#A0A0A0" />
                 </LinearLayout>
+
+                <!-- BLE Advertising Switch (0x08) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="BLE Advertising"
+                        android:textColor="@color/black"
+                        android:textSize="28sp" />
+
+                    <Switch
+                        android:id="@+id/switch_ble_adv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:scaleX="1.8"
+                        android:scaleY="1.8"
+                        android:layout_marginRight="15dp"
+                        android:thumbTint="@color/colorPrimary"
+                        android:trackTint="#A0A0A0" />
+                </LinearLayout>
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 

@@ -35,6 +35,7 @@ public class SettingPageManager {
     private Switch switchBuzzer;
     private Switch switchGatt;
     private Switch switchFilterLower;
+    private Switch switchBleAdv;
     private String selectedPortPath = "";
     private String[] mDevices;
 
@@ -93,6 +94,15 @@ public class SettingPageManager {
         switchFilterLower.setOnCheckedChangeListener((buttonView, isChecked) -> {
             prefs.edit().putBoolean("pref_filter_lower_enabled", isChecked).apply();
             sendCmd(0x07, new byte[]{(byte) (isChecked ? 1 : 0)});
+        });
+
+        // BLE Advertising Control (0x08)
+        switchBleAdv = mRootView.findViewById(R.id.switch_ble_adv);
+        boolean isBleAdvEnabled = prefs.getBoolean("pref_ble_adv_enabled", false);
+        switchBleAdv.setChecked(isBleAdvEnabled);
+        switchBleAdv.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            prefs.edit().putBoolean("pref_ble_adv_enabled", isChecked).apply();
+            sendCmd(0x08, new byte[]{(byte) (isChecked ? 1 : 0)});
         });
 
         // General Commands

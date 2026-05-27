@@ -56,6 +56,9 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     private String selectedDevice2 = "";
     private boolean isPort2Opened = false;
 
+    private SerialPortLogger mLogger1;
+    private SerialPortLogger mLogger2;
+
     // Buffers for sticky packets processing
     private StringBuilder mBuffer1 = new StringBuilder();
     private StringBuilder mBuffer2 = new StringBuilder();
@@ -246,6 +249,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
                     updateButtonState1();
                     if (success) {
                         appendLog(binding.tvData1, "串口打开成功: " + selectedDevice1);
+                        mLogger1 = new SerialPortLogger(selectedDevice1);
                     } else {
                         appendLog(binding.tvData1, "串口打开失败: " + status);
                     }
@@ -254,6 +258,9 @@ public class MultiSerialPortActivity extends AppCompatActivity {
             new MultiSerialPortManager.OnSerialPortDataCallback() {
                 @Override
                 public void onDataReceived(String serialId, byte[] data) {
+                    if (mLogger1 != null) {
+                        mLogger1.logData(data);
+                    }
                     handleReceivedData(data, mBuffer1, binding.tvData1, binding.cbHexRecv1.isChecked(), 1);
                 }
 
@@ -265,6 +272,10 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     }
 
     public void closeSerialPort1() {
+        if (mLogger1 != null) {
+            mLogger1.stopLogging();
+            mLogger1 = null;
+        }
         MultiSerialPortManager manager = SimpleSerialPortManager.multi();
         manager.closeSerialPort(PORT_1_ID);
         isPort1Opened = false;
@@ -340,6 +351,7 @@ public class MultiSerialPortActivity extends AppCompatActivity {
                     updateButtonState2();
                     if (success) {
                         appendLog(binding.tvData2, "串口打开成功: " + selectedDevice2);
+                        mLogger2 = new SerialPortLogger(selectedDevice2);
                     } else {
                         appendLog(binding.tvData2, "串口打开失败: " + status);
                     }
@@ -348,6 +360,9 @@ public class MultiSerialPortActivity extends AppCompatActivity {
             new MultiSerialPortManager.OnSerialPortDataCallback() {
                 @Override
                 public void onDataReceived(String serialId, byte[] data) {
+                    if (mLogger2 != null) {
+                        mLogger2.logData(data);
+                    }
                     handleReceivedData(data, mBuffer2, binding.tvData2, binding.cbHexRecv2.isChecked(), 2);
                 }
 
@@ -359,6 +374,10 @@ public class MultiSerialPortActivity extends AppCompatActivity {
     }
 
     public void closeSerialPort2() {
+        if (mLogger2 != null) {
+            mLogger2.stopLogging();
+            mLogger2 = null;
+        }
         MultiSerialPortManager manager = SimpleSerialPortManager.multi();
         manager.closeSerialPort(PORT_2_ID);
         isPort2Opened = false;
@@ -468,9 +487,9 @@ public class MultiSerialPortActivity extends AppCompatActivity {
         textView.append(logLine);
 
         // Limit length to prevent memory/performance issues
-        if (textView.length() > 10000) {
+        if (textView.length() > 100000) {
             String content = textView.getText().toString();
-            textView.setText("...[Truncated]\n" + content.substring(content.length() - 5000));
+            textView.setText("...[Truncated]\n" + content.substring(content.length() - 50000));
         }
 
         // Auto Scroll

@@ -1,0 +1,1546 @@
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.07, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.11, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-39.69, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.33, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.22, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-64.50, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.61, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-67.38, dist= 3.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.77, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.81, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.44, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.34, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=101, MAC=5E:CF:0A:00:D2:86, rssi=-86.28, dist=15.8, Name=BYD_BLE5  , Type=ADVi  , Brand=0x6000    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.96, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.63, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-82.15, dist=11.7, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-81.81, dist=10.8, Name=Unknown   , Type=SCAN  , Brand=Apple     
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.48, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.40, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-39.20, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.51, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.59, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-54.23, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.69, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.74, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-65.11, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-67.28, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.99, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-69.33, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.04, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.65, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.83, dist= 8.6, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.67, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.51, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.42, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.49, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.35, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-74.99, dist= 6.3, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-51.19, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.36, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.73, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.19, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-68.06, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-58.23, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.59, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.46, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-42.98, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.69, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.74, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-74.92, dist= 6.3, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-74.72, dist= 6.3, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.13, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-53.53, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-61.00, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.46, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-64.85, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-66.93, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.82, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.84, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-43.94, dist= 0.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.10, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.42, dist= 6.8, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.82, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.85, dist= 8.6, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-54.18, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-62.88, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-64.30, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.86, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-74.84, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.35, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-42.99, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-54.75, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.39, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.12, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.33, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.80, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.87, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.16, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-68.94, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-53.99, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.84, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.55, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.98, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.43, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.10, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.38, dist=12.6, Name=MiCar478C9, Type=SCAN  , Brand=Apple     
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.37, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.48, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.59, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-53.00, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-64.21, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.26, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.61, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.68, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.35, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-55.96, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.29, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.06, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-39.68, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.24, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.19, dist= 6.8, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-51.37, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.38, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.63, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.23, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.58, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-69.39, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.85, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.88, dist= 8.6, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.68, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=41:52:8D:75:94:24, rssi=-43.52, dist= 0.6, Name=Unknown   , Type=ADVi  , Brand=0x079A    
+ID=  3, MAC=41:52:8D:75:94:24, rssi=-43.18, dist= 0.6, Name=Unknown   , Type=SCAN  , Brand=0x079A    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.38, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.33, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.09, dist= 6.8, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-53.66, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.09, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.25, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.19, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-60.65, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.87, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-68.42, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.57, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.65, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.29, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.09, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.23, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.03, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.03, dist= 6.8, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-55.84, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.76, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.02, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.42, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.17, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.72, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-67.60, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.21, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.06, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.67, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.18, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.16, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.67, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-58.14, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.86, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.06, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-64.84, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-65.22, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.05, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-69.55, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-55.05, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.16, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.14, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.78, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-82.89, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-59.18, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.13, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-83.40, dist=12.6, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.20, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-71.24, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 26, MAC=00:60:37:A6:99:89, rssi=-88.44, dist=18.5, Name=BYD       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.13, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.11, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.42, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.58, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-65.68, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-72.81, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.11, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.10, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-50.14, dist= 1.0, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-58.46, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-68.42, dist= 4.0, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.65, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.10, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.52, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.10, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.09, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-50.45, dist= 1.0, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-49.97, dist= 0.9, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-75.97, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-43.29, dist= 0.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-49.77, dist= 0.9, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-49.34, dist= 0.9, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-67.64, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.68, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-61.18, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-73.18, dist= 5.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-74.93, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.25, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.82, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.87, dist=12.6, Name=MiCar478C9, Type=SCAN  , Brand=Apple     
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-43.98, dist= 0.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-48.34, dist= 0.9, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.65, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.81, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-74.83, dist= 6.3, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.09, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.93, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-59.37, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.84, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.67, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.73, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-55.23, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.70, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-42.08, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.26, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.19, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.28, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.08, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.94, dist= 8.6, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.11, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-53.42, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.27, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-47.21, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.94, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.84, dist= 8.6, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.72, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 18, MAC=32:4B:F8:3E:E5:63, rssi=-83.74, dist=12.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.66, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.35, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-57.74, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-67.12, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-68.35, dist= 4.0, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-75.53, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.49, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.04, dist= 8.6, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.31, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-55.22, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-78.84, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  3, MAC=41:52:8D:75:94:24, rssi=-40.96, dist= 0.5, Name=Unknown   , Type=ADVi  , Brand=0x079A    
+ID=  3, MAC=41:52:8D:75:94:24, rssi=-41.84, dist= 0.5, Name=Unknown   , Type=SCAN  , Brand=0x079A    
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.80, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-39.42, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.09, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.18, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-57.26, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.00, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.25, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-60.67, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-76.83, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-69.81, dist= 4.3, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-70.44, dist= 4.6, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.22, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 26, MAC=00:60:37:A6:99:89, rssi=-88.34, dist=18.5, Name=BYD       , Type=ADVi  , Brand=Unknown   
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-82.37, dist=11.7, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-82.60, dist=11.7, Name=Unknown   , Type=SCAN  , Brand=Apple     
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.17, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.15, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.81, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-79.15, dist= 9.3, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.17, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=101, MAC=5E:CF:0A:00:D2:86, rssi=-86.27, dist=15.8, Name=BYD_BLE5  , Type=ADVi  , Brand=0x6000    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-38.79, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.96, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.96, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 26, MAC=00:60:37:A6:99:89, rssi=-88.63, dist=18.5, Name=BYD       , Type=ADVi  , Brand=Unknown   
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.63, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.49, dist=12.6, Name=MiCar478C9, Type=SCAN  , Brand=Apple     
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.15, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.14, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.20, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.30, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.86, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.46, dist= 8.6, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-51.72, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-70.36, dist= 4.6, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-69.26, dist= 4.3, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-59.24, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-76.27, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.13, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 69, MAC=5C:5A:89:F4:2C:DF, rssi=-84.20, dist=13.6, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID= 69, MAC=5C:5A:89:F4:2C:DF, rssi=-84.11, dist=13.6, Name=Unknown   , Type=SCAN  , Brand=Apple     
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.60, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.92, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.35, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.23, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-58.59, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-42.76, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 26, MAC=00:60:37:A6:99:89, rssi=-89.13, dist=20.0, Name=BYD       , Type=ADVi  , Brand=Unknown   
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-58.43, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-74.76, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.10, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.07, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 19, MAC=E4:01:84:F7:0B:CE, rssi=-87.87, dist=17.1, Name=MiCar0BCE , Type=ADVi  , Brand=Apple     
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.28, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.26, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.89, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.03, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-46.02, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 18, MAC=32:4B:F8:3E:E5:63, rssi=-84.41, dist=13.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.88, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=101, MAC=5E:CF:0A:00:D2:86, rssi=-87.67, dist=17.1, Name=BYD_BLE5  , Type=ADVi  , Brand=0x6000    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.63, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.75, dist= 7.4, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-60.76, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-72.71, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.02, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.61, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.21, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.12, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.28, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 26, MAC=00:60:37:A6:99:89, rssi=-88.89, dist=18.5, Name=BYD       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.76, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.93, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.95, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-50.83, dist= 1.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-67.66, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.87, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-62.62, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-74.81, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.55, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.36, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.05, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-82.47, dist=11.7, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-82.99, dist=11.7, Name=Unknown   , Type=SCAN  , Brand=Apple     
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.60, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-38.68, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.68, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.75, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-52.85, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-67.73, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-68.77, dist= 4.0, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.76, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-76.07, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.78, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.82, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.55, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.64, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.70, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.74, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-58.61, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.76, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.67, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-51.44, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-64.68, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-69.86, dist= 4.3, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-74.93, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.93, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-83.08, dist=12.6, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-82.82, dist=11.7, Name=Unknown   , Type=SCAN  , Brand=Apple     
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-58.97, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-83.93, dist=12.6, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-83.10, dist=12.6, Name=HBB8903401, Type=SCAN  , Brand=Unknown   
+ID= 18, MAC=32:4B:F8:3E:E5:63, rssi=-84.81, dist=13.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-42.48, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.77, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.81, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-83.05, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.55, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-73.86, dist= 5.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-77.23, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.63, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.51, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.05, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-76.65, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.47, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.79, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-54.54, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-62.03, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.48, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.38, dist=10.0, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 38, MAC=52:58:74:92:7D:AD, rssi=-82.92, dist=11.7, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-71.96, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=101, MAC=5E:CF:0A:00:D2:86, rssi=-87.65, dist=17.1, Name=BYD_BLE5  , Type=ADVi  , Brand=0x6000    
+ID=101, MAC=5E:CF:0A:00:D2:86, rssi=-86.71, dist=15.8, Name=BYD_BLE5  , Type=SCAN  , Brand=0x6000    
+ID=  3, MAC=41:52:8D:75:94:24, rssi=-44.00, dist= 0.6, Name=Unknown   , Type=ADVi  , Brand=0x079A    
+ID=  3, MAC=41:52:8D:75:94:24, rssi=-44.00, dist= 0.6, Name=Unknown   , Type=SCAN  , Brand=0x079A    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.57, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.36, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 18, MAC=32:4B:F8:3E:E5:63, rssi=-85.35, dist=14.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.55, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.36, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-57.44, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.92, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.66, dist= 7.4, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.03, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-68.37, dist= 4.0, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.34, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-69.88, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.71, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.72, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.51, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-76.37, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.52, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.14, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.36, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.28, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.06, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-39.24, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-58.09, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.71, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-64.71, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.83, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.41, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.51, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-68.15, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.59, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.66, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.58, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-38.18, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-58.70, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.83, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.20, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.55, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-65.01, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-76.41, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.16, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.13, dist=10.0, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 26, MAC=00:60:37:A6:99:89, rssi=-89.13, dist=20.0, Name=BYD       , Type=ADVi  , Brand=Unknown   
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.76, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.80, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.85, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-57.21, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.64, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.26, dist= 7.4, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.91, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-65.76, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-67.61, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-68.22, dist= 4.0, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-67.67, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-77.23, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.13, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-58.55, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-82.91, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.78, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-54.56, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-75.95, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-64.51, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 40, MAC=4A:8D:64:7B:B8:CD, rssi=-89.31, dist=20.0, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.12, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.10, dist=10.0, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-77.50, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 70, MAC=65:92:01:7E:15:F2, rssi=-80.48, dist=10.0, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-84.02, dist=13.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 10, MAC=E4:01:8C:98:C5:14, rssi=-84.73, dist=13.6, Name=MiCar478C9, Type=SCAN  , Brand=Apple     
+ID= 18, MAC=32:4B:F8:3E:E5:63, rssi=-85.47, dist=14.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-42.28, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-57.34, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.75, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.52, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.33, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.62, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.10, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.95, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-62.55, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-67.29, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-66.60, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-66.19, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.50, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.62, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.97, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-76.88, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.70, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.56, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-56.40, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 18, MAC=32:4B:F8:3E:E5:63, rssi=-85.69, dist=14.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.65, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.96, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.73, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.92, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.20, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-64.42, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-66.08, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.64, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.71, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-77.01, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.43, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.90, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.45, dist= 8.6, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.86, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-57.61, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-65.06, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.22, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-62.90, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.13, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.83, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.80, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-83.69, dist=12.6, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-82.59, dist=11.7, Name=HBB8903401, Type=SCAN  , Brand=Unknown   
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.46, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.32, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.97, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.83, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.62, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=111, MAC=60:0C:73:4B:83:05, rssi=-89.73, dist=20.0, Name=BYD_BLE5  , Type=ADVi  , Brand=0x6000    
+ID=101, MAC=5E:CF:0A:00:D2:86, rssi=-86.29, dist=15.8, Name=BYD_BLE5  , Type=ADVi  , Brand=0x6000    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-39.03, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-57.12, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-65.46, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-83.04, dist=12.6, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.92, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-67.54, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.63, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.85, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 26, MAC=00:60:37:A6:99:89, rssi=-89.17, dist=20.0, Name=BYD       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.42, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.63, dist= 8.6, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-57.76, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-38.73, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-54.08, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.50, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.21, dist= 8.6, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-65.77, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-83.03, dist=12.6, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.71, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.75, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.28, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.21, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-67.83, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.93, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.56, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-58.56, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 70, MAC=65:92:01:7E:15:F2, rssi=-79.97, dist= 9.3, Name=Unknown   , Type=ADVi  , Brand=Apple     
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.26, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-50.87, dist= 1.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.93, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.69, dist= 7.4, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-66.03, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.77, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-79.68, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.93, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-79.04, dist= 9.3, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-77.17, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-62.74, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-62.78, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-68.08, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=101, MAC=5E:CF:0A:00:D2:86, rssi=-86.58, dist=15.8, Name=BYD_BLE5  , Type=ADVi  , Brand=0x6000    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-58.83, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.92, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.65, dist= 8.6, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-41.25, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-49.12, dist= 0.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.78, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-64.50, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-44.96, dist= 0.6, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-44.98, dist= 0.6, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.58, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-62.43, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-62.34, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.33, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.50, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.47, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-50.77, dist= 1.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-62.21, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.23, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-62.08, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-61.87, dist= 2.3, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-70.16, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-83.01, dist=12.6, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID= 16, MAC=3C:1A:CC:5D:D0:90, rssi=-82.74, dist=11.7, Name=HBB8903401, Type=SCAN  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.36, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-78.00, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.68, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.60, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  7, MAC=C2:18:03:E1:2A:E2, rssi=-76.69, dist= 7.4, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-52.54, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-63.64, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.89, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.93, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-76.14, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-62.90, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-63.96, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.77, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.45, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-72.04, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=101, MAC=5E:CF:0A:00:D2:86, rssi=-87.16, dist=17.1, Name=BYD_BLE5  , Type=ADVi  , Brand=0x6000    
+ID= 89, MAC=74:D2:85:88:D2:DC, rssi=-89.97, dist=20.0, Name=BYD BLE3  , Type=ADVi  , Brand=0xD274    
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-59.22, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.68, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=35:02:DF:3C:20:C1, rssi=-45.51, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-40.19, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=00:25:07:14:0C:F3, rssi=-80.52, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+[00:04:29.136,331] <wrn> BT_sniffer: Rebooting deviceID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-53.98, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 59, MAC=10:51:7A:E0:52:19, rssi=-64.50, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+...
+ID= 14, MAC=02:F3:FD:CF:56:79, rssi=-77.24, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.10, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  1, MAC=C8:46:82:00:15:F6, rssi=-65.93, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=4C:97:05:E0:3B:22, rssi=-75.85, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=16:5C:BD:50:3C:97, rssi=-72.21, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=2D:24:F9:B4:9B:A2, rssi=-58.75, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 72, MAC=31:C4:B9:ED:23:A7, rssi=-38.69, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=03:B3:D8:A4:B4:9A, rssi=-52.61, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+[00:00:00.002,718] <err> spi_nor: Device id 00 00 00 does not match config c2 28 17
+*** Booting nRF Connect SDK v3.1.0-6c6e5b32496e ***
+*** Using Zephyr OS v4.1.99-1612683d4010 ***
+FW Version: BT_FW_V1.2.1ID=  5, MAC=C8:46:82:00:15:F6, rssi=-69.23, dist= 4.3, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-48.66, dist= 0.9, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-48.40, dist= 0.9, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-48.29, dist= 0.9, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-48.19, dist= 0.9, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.28, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.89, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-48.45, dist= 0.9, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-48.59, dist= 0.9, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.00, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.00, dist=10.0, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-48.46, dist= 0.9, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.70, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-69.03, dist= 4.3, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.81, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.84, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-47.37, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.65, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.01, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.50, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.41, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.17, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.44, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.13, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.87, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.50, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.30, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.10, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-61.83, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.02, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.78, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.91, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.10, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.17, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-62.99, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.86, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-60.88, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.96, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-57.00, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-60.91, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.57, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.34, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.04, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.10, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.06, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.19, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.22, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.71, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.13, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.41, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.54, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-78.52, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.26, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-60.27, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.00, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-55.23, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.31, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.33, dist= 3.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-78.83, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.68, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.28, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-57.73, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.68, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.24, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.00, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.55, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-77.90, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.26, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.18, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.48, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.73, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-62.28, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-55.97, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.09, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.72, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.88, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-66.06, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.95, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.92, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.94, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.11, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.00, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.05, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-59.05, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-55.86, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.01, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.40, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-65.06, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.52, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-41.78, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.96, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-61.04, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.00, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.00, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-41.00, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.27, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.14, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-62.64, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.79, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.09, dist= 3.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.02, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.01, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-51.56, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.02, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-67.09, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.62, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.73, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.55, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.97, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.63, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.69, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-61.37, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-63.67, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.85, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-68.36, dist= 4.0, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-69.00, dist= 4.0, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-49.23, dist= 0.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-67.96, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.71, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.49, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.39, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.67, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.47, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.56, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.54, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.16, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.95, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-50.74, dist= 1.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-68.68, dist= 4.0, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-68.00, dist= 4.0, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-68.59, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-77.63, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.39, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.31, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.01, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.83, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-60.60, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-62.94, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-52.33, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.47, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.88, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-68.82, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.41, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.41, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.55, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.73, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.65, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.75, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-61.17, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.51, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.22, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.09, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.71, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.85, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.06, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.22, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.34, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.83, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.07, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-63.17, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-79.38, dist= 9.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.80, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-67.99, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.05, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.58, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.34, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-43.41, dist= 0.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.16, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.11, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-61.52, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-52.55, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.74, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.88, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.33, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.20, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.03, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.02, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-42.84, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.60, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.32, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.55, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.66, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-51.32, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-79.23, dist= 9.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.53, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.29, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.60, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-41.56, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.89, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-66.25, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.86, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.90, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.84, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.75, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.71, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.57, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.61, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.27, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.87, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.89, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.09, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.30, dist= 6.8, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-56.27, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.08, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.22, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.70, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.78, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.46, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-79.89, dist= 9.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-80.30, dist=10.0, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.29, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.23, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.25, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.09, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.88, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.02, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.84, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-67.89, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-57.01, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.01, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.92, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.70, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-42.51, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.94, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.34, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.75, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-80.71, dist=10.0, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-57.19, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.26, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.44, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.15, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.94, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.10, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.17, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.62, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.33, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.07, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-60.46, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-67.16, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.27, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.20, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-55.43, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-70.73, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.30, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.00, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-41.33, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.50, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.60, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-68.16, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-62.49, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.63, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.15, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-72.84, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.12, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.79, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.55, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.57, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.42, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-68.91, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-80.21, dist=10.0, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-79.49, dist= 9.3, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-61.35, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.58, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-58.08, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-72.65, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.34, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.54, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.28, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.86, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.10, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.81, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.77, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-68.81, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.50, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-59.68, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.32, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-72.38, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.03, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.85, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.56, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.20, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.96, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.14, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.10, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-68.63, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-60.98, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.11, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.68, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-60.83, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.03, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.84, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.70, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.39, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.53, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.59, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-66.99, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-63.04, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-59.70, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.62, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.55, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.05, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.56, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.07, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.07, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.75, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.89, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.61, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-62.91, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-58.67, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.63, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.78, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.81, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-42.89, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-66.73, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.16, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.41, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.09, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.37, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-55.85, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-73.13, dist= 5.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.73, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.33, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.08, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-41.41, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-67.82, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.90, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-51.89, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=3C:1A:CC:5D:D0:90, rssi=-82.00, dist=11.7, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.04, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.81, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.30, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-67.77, dist= 3.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-60.75, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-49.53, dist= 0.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.16, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.85, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.09, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.88, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-74.80, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.70, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-51.10, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-72.18, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.39, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.87, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.88, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.57, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.20, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.13, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.85, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.25, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.51, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.32, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-52.66, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.62, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-70.55, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.78, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.78, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.50, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.62, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.69, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-62.88, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-52.95, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 18, MAC=41:52:8D:75:94:24, rssi=-44.96, dist= 0.6, Name=Unknown   , Type=SCAN  , Brand=0x079A    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.00, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.19, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.10, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.07, dist= 7.4, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.19, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.89, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.93, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.04, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.29, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.17, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.33, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.80, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.97, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.89, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.72, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.88, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.92, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-83.00, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.91, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.73, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-51.63, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.30, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.75, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.37, dist= 6.8, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.74, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.34, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.05, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-72.70, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.66, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.97, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.98, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.05, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.70, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-52.09, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.12, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.85, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.70, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.71, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.54, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.12, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-74.99, dist= 6.3, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-72.69, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.71, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.26, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.61, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-53.62, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-56.49, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.66, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.18, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-74.67, dist= 6.3, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-70.19, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.87, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-74.67, dist= 6.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-74.54, dist= 6.3, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-62.94, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.53, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-58.91, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.83, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.86, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.42, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-74.92, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.76, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-74.22, dist= 6.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-74.18, dist= 6.3, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-60.38, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.18, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.11, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.24, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-59.02, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.57, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.86, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-74.13, dist= 6.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.52, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-83.00, dist=12.6, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.70, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.77, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-58.65, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.83, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.16, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-57.10, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-58.77, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.18, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.15, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.15, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.37, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-74.07, dist= 6.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.96, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.79, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.80, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.03, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.19, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.08, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-60.28, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-57.84, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-57.04, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.21, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.36, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-74.51, dist= 6.3, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-74.14, dist= 6.3, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.35, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.54, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.04, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.87, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-35.97, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.74, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.08, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-61.28, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.01, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.06, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.32, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-73.99, dist= 5.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-74.20, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-62.08, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 18, MAC=41:52:8D:75:94:24, rssi=-43.99, dist= 0.6, Name=Unknown   , Type=ADVi  , Brand=0x079A    
+ID= 18, MAC=41:52:8D:75:94:24, rssi=-42.99, dist= 0.5, Name=Unknown   , Type=SCAN  , Brand=0x079A    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.62, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.02, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.73, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.29, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-73.68, dist= 5.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.35, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.60, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.50, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-57.74, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.94, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.16, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.73, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-70.51, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.47, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.36, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.16, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.51, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.65, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.06, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.53, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.44, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.40, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-60.45, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.72, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.75, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.78, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.43, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.33, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.05, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.87, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.48, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-62.68, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.77, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-52.55, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.23, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.68, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.73, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.43, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.18, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.14, dist=10.0, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.65, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.83, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.61, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-58.38, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.70, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-50.87, dist= 1.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.19, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.99, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.00, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.00, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-77.31, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-74.76, dist= 6.3, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-74.56, dist= 6.3, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.63, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.18, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-55.82, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.12, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.10, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.92, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.94, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-70.22, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-74.89, dist= 6.3, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.69, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.56, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-53.19, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.65, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.62, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-81.98, dist=10.8, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.16, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.35, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.24, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.58, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.24, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.97, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.53, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-81.93, dist=10.8, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.75, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.04, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.47, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=3C:1A:CC:5D:D0:90, rssi=-81.21, dist=10.8, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.46, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-55.83, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.27, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.14, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.10, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.17, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.48, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.21, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.15, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.03, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.04, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.71, dist= 3.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-79.71, dist= 9.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.87, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.67, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.15, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.81, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.91, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.51, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-80.18, dist=10.0, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.11, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.64, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.42, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.30, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.12, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-80.63, dist=10.0, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-55.98, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=3C:1A:CC:5D:D0:90, rssi=-82.16, dist=11.7, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-66.14, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-80.81, dist=10.0, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-80.84, dist=10.0, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-55.81, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.96, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-77.22, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.98, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.82, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.39, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-66.29, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-81.08, dist=10.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.68, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.01, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.01, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-56.54, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.50, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.59, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.40, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.56, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.66, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.15, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.76, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.36, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-56.66, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.53, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.71, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-68.94, dist= 4.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.77, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.89, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.92, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-80.50, dist=10.0, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.06, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.76, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.62, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.43, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-61.81, dist= 2.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-56.68, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-79.72, dist= 9.3, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.95, dist= 8.6, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.45, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-60.93, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-63.19, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.27, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.54, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.09, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.61, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.25, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.24, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.16, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.43, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.33, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.21, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.02, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.69, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.79, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.74, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.83, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.61, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.13, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-60.39, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.26, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.69, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-57.07, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.96, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.34, dist= 7.9, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.54, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-70.09, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.28, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.20, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.13, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-81.74, dist=10.8, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.04, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.08, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.37, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.15, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.35, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.34, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-58.64, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-74.59, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.53, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.15, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.11, dist= 2.5, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.02, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.92, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.53, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-57.75, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-63.68, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-58.59, dist= 1.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.89, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.61, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-73.75, dist= 5.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.52, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.69, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.78, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-56.54, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.15, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.04, dist= 3.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.39, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-81.84, dist=10.8, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.23, dist=11.7, Name=MiCar478C9, Type=SCAN  , Brand=Apple     
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-59.18, dist= 2.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.75, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.03, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.11, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.68, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.30, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.86, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.18, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.14, dist=11.7, Name=MiCar478C9, Type=SCAN  , Brand=Apple     
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.81, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-57.13, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-47.08, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.63, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.99, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.73, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-77.19, dist= 7.9, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.90, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.58, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.06, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.34, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-55.43, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.41, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.65, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.73, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.44, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-77.50, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-70.35, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.87, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.90, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.39, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.38, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.88, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-63.86, dist= 2.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.36, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.69, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.30, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.52, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.87, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.36, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.26, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.22, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.34, dist=10.0, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-80.09, dist=10.0, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.23, dist= 3.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.71, dist= 3.2, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.16, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.68, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.63, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.56, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.39, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.26, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.41, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.94, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.39, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.72, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.73, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.85, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.51, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.15, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.65, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.33, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-57.66, dist= 1.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.08, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.21, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.20, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.13, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.94, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.95, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-72.16, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.17, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.19, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.45, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.97, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-55.95, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.47, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.63, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.76, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-50.76, dist= 1.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.82, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.17, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-78.96, dist= 8.6, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.82, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.09, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.30, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.61, dist= 6.8, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-60.78, dist= 2.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.60, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.57, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.39, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.78, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 18, MAC=41:52:8D:75:94:24, rssi=-44.98, dist= 0.6, Name=Unknown   , Type=ADVi  , Brand=0x079A    
+ID= 18, MAC=41:52:8D:75:94:24, rssi=-44.99, dist= 0.6, Name=Unknown   , Type=SCAN  , Brand=0x079A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.85, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-47.10, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-41.05, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-52.75, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.07, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.96, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.78, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-62.50, dist= 2.5, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.24, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-78.83, dist= 8.6, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.66, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.14, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.19, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-71.16, dist= 5.0, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-47.06, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-42.89, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.47, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.28, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.44, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-74.92, dist= 6.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-47.49, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-70.61, dist= 4.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.41, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.83, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.26, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.90, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.81, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-40.61, dist= 0.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.57, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.21, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.16, dist= 2.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-82.12, dist=11.7, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-81.83, dist=10.8, Name=MiCar478C9, Type=SCAN  , Brand=Apple     
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-47.50, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-47.37, dist= 0.8, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.82, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-62.84, dist= 2.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.45, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-72.50, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 14, MAC=3C:1A:CC:5D:D0:90, rssi=-82.84, dist=11.7, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.48, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.41, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.93, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.11, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-63.23, dist= 2.7, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-47.34, dist= 0.8, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.99, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-51.67, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-75.81, dist= 6.8, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.47, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.14, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.98, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-55.75, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.91, dist= 2.9, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.09, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-49.17, dist= 0.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.65, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.48, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.41, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.20, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.40, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.28, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.53, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.62, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 14, MAC=3C:1A:CC:5D:D0:90, rssi=-83.97, dist=12.6, Name=HBB8903401, Type=ADVi  , Brand=Unknown   
+ID= 14, MAC=3C:1A:CC:5D:D0:90, rssi=-83.68, dist=12.6, Name=HBB8903401, Type=SCAN  , Brand=Unknown   
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.44, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.38, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-51.51, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.50, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.42, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.00, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-53.05, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.20, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.45, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.24, dist= 3.4, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.66, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.75, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.53, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.63, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-81.81, dist=10.8, Name=MiCar478C9, Type=ADVi  , Brand=Apple     
+ID=  8, MAC=E4:01:8C:98:C5:14, rssi=-81.86, dist=10.8, Name=MiCar478C9, Type=SCAN  , Brand=Apple     
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.72, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.59, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-39.85, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-52.73, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.31, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.09, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-65.70, dist= 3.2, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.87, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.04, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.20, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.32, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.25, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.21, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-38.45, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.94, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.50, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.00, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.85, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-54.28, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.43, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.49, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.29, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-66.63, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.76, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.16, dist= 6.8, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.76, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.40, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.85, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.95, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.13, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.75, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-67.95, dist= 3.7, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-52.02, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.23, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 18, MAC=41:52:8D:75:94:24, rssi=-42.94, dist= 0.5, Name=Unknown   , Type=ADVi  , Brand=0x079A    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.62, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-55.56, dist= 1.5, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.92, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.32, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.45, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-78.39, dist= 8.6, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-69.52, dist= 4.3, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-49.79, dist= 0.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-76.49, dist= 7.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-72.15, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-75.73, dist= 6.8, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.94, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.77, dist= 9.3, Name=三楼女�, Type=SCAN  , Brand=0xB8E4    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.39, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.31, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-53.90, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-36.76, dist= 0.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.45, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.55, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-77.73, dist= 7.9, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.97, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.48, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-69.03, dist= 4.3, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-68.07, dist= 4.0, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-52.21, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  6, MAC=4C:97:05:E0:3B:22, rssi=-77.19, dist= 7.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.11, dist= 7.4, Name=Unknown   , Type=ADVi  , Brand=0x0065    
+ID= 13, MAC=C2:18:03:E1:2A:E2, rssi=-76.30, dist= 7.4, Name=Unknown   , Type=SCAN  , Brand=0x0065    
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.21, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-52.42, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.52, dist= 7.4, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-76.23, dist= 7.4, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.33, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.41, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.33, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.85, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-46.06, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.88, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-52.83, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-64.04, dist= 2.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.91, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-52.35, dist= 1.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.82, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.74, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 11, MAC=00:25:07:14:0C:F3, rssi=-79.90, dist= 9.3, Name=三楼女�, Type=ADVi  , Brand=0x4556    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.59, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.67, dist= 0.7, Name=SIBYL Pro1, Type=SCAN  , Brand=0xC912    
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-69.81, dist= 4.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-53.69, dist= 1.3, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.20, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.40, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.67, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-64.82, dist= 2.9, Name=W02_0015F6, Type=SCAN  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-51.78, dist= 1.1, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.51, dist= 6.8, Name=lxc       , Type=ADVi  , Brand=Unknown   
+ID= 15, MAC=02:F3:FD:CF:56:79, rssi=-75.21, dist= 6.8, Name=lxc       , Type=SCAN  , Brand=Unknown   
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-65.83, dist= 3.2, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-54.81, dist= 1.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  9, MAC=31:C4:B9:ED:23:A7, rssi=-37.13, dist= 0.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  5, MAC=C8:46:82:00:15:F6, rssi=-66.79, dist= 3.4, Name=W02_0015F6, Type=ADVi  , Brand=0x585A    
+ID=  2, MAC=03:B3:D8:A4:B4:9A, rssi=-49.82, dist= 0.9, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID= 17, MAC=16:5C:BD:50:3C:97, rssi=-72.78, dist= 5.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  3, MAC=10:51:7A:E0:52:19, rssi=-66.29, dist= 3.4, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  4, MAC=35:02:DF:3C:20:C1, rssi=-45.64, dist= 0.7, Name=SIBYL Pro1, Type=ADVi  , Brand=0xC912    
+ID= 12, MAC=32:4B:F8:3E:E5:63, rssi=-85.35, dist=14.7, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
+ID=  7, MAC=2D:24:F9:B4:9B:A2, rssi=-56.74, dist= 1.6, Name=Unknown   , Type=NCNi  , Brand=Microsoft 
